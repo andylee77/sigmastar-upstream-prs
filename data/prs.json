@@ -17,12 +17,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
-  "pending": [
-   {
-    "state": "in",
-    "what": "the dawn read on three outdoor SigmaStar cameras"
-   }
-  ]
+  "pending": []
  },
  {
   "id": "rmr-cleanup",
