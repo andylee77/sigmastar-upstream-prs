@@ -1,0 +1,468 @@
+[
+ {
+  "id": "harness",
+  "url": "https://github.com/gtxaspec/raptor/pull/137",
+  "repo": "gtxaspec/raptor",
+  "number": 137,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "Q2",
+  "url": "https://github.com/gtxaspec/raptor/pull/138",
+  "repo": "gtxaspec/raptor",
+  "number": 138,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": [
+   {
+    "state": "in",
+    "what": "the dawn read on three outdoor SigmaStar cameras"
+   }
+  ]
+ },
+ {
+  "id": "rmr-cleanup",
+  "url": "https://github.com/gtxaspec/raptor/pull/139",
+  "repo": "gtxaspec/raptor",
+  "number": 139,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "rmr-sync",
+  "url": "https://github.com/gtxaspec/raptor/pull/140",
+  "repo": "gtxaspec/raptor",
+  "number": 140,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "model-find",
+  "url": "https://github.com/gtxaspec/raptor/pull/141",
+  "repo": "gtxaspec/raptor",
+  "number": 141,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "nmem",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/33",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 33,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "Q1",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2436",
+  "repo": "themactep/thingino-firmware",
+  "number": 2436,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "Q6",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2437",
+  "repo": "themactep/thingino-firmware",
+  "number": 2437,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "MMC1",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2438",
+  "repo": "themactep/thingino-firmware",
+  "number": 2438,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "C210",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2439",
+  "repo": "themactep/thingino-firmware",
+  "number": 2439,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "T31L",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2440",
+  "repo": "themactep/thingino-firmware",
+  "number": 2440,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "A1",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/34",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 34,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "A3",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/35",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 35,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "A4",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/36",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 36,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [
+   "A1",
+   "A3"
+  ],
+  "waits": "A1 and A3 merged",
+  "pending": []
+ },
+ {
+  "id": "A5",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/37",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 37,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [
+   "A4"
+  ],
+  "waits": "A4 merged",
+  "pending": [
+   {
+    "state": "waiting",
+    "what": "the daylight ring count on an outdoor camera"
+   }
+  ]
+ },
+ {
+  "id": "A6",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/38",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 38,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [
+   "A4"
+  ],
+  "waits": "A4 merged",
+  "pending": []
+ },
+ {
+  "id": "A7",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/39",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 39,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [
+   "A4"
+  ],
+  "waits": "A4 merged",
+  "pending": []
+ },
+ {
+  "id": "A8",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/40",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 40,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [
+   "A4"
+  ],
+  "waits": "A4 merged",
+  "pending": []
+ },
+ {
+  "id": "A9",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/41",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 41,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [
+   "A4"
+  ],
+  "waits": "A4 merged",
+  "pending": [
+   {
+    "state": "waiting",
+    "what": "a day's soak of the frame-mode sub stream on a PTZ camera"
+   }
+  ]
+ },
+ {
+  "id": "B1",
+  "url": "https://github.com/gtxaspec/raptor/pull/142",
+  "repo": "gtxaspec/raptor",
+  "number": 142,
+  "group": "raptor",
+  "depends": [
+   "A4"
+  ],
+  "waits": "A4 merged",
+  "pending": []
+ },
+ {
+  "id": "B2",
+  "url": "https://github.com/gtxaspec/raptor/pull/143",
+  "repo": "gtxaspec/raptor",
+  "number": 143,
+  "group": "raptor",
+  "depends": [
+   "A1"
+  ],
+  "waits": "A1 merged",
+  "pending": []
+ },
+ {
+  "id": "B3",
+  "url": "https://github.com/gtxaspec/raptor/pull/144",
+  "repo": "gtxaspec/raptor",
+  "number": 144,
+  "group": "raptor",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "C1",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2441",
+  "repo": "themactep/thingino-firmware",
+  "number": 2441,
+  "group": "thingino-firmware: platform",
+  "depends": [
+   "A4",
+   "B1",
+   "B2"
+  ],
+  "waits": "A4, B1 and B2 merged, and the pin bump",
+  "pending": []
+ },
+ {
+  "id": "C2",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2442",
+  "repo": "themactep/thingino-firmware",
+  "number": 2442,
+  "group": "Camera profiles",
+  "depends": [
+   "C1",
+   "Q1",
+   "Q5"
+  ],
+  "waits": "C1, Q1 and Q5 merged",
+  "pending": []
+ },
+ {
+  "id": "C3a",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2443",
+  "repo": "themactep/thingino-firmware",
+  "number": 2443,
+  "group": "PTZ",
+  "depends": [
+   "C2"
+  ],
+  "waits": "C2 merged",
+  "pending": []
+ },
+ {
+  "id": "C3b",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2444",
+  "repo": "themactep/thingino-firmware",
+  "number": 2444,
+  "group": "PTZ",
+  "depends": [
+   "C3a"
+  ],
+  "waits": "C3a merged",
+  "pending": []
+ },
+ {
+  "id": "C5",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2445",
+  "repo": "themactep/thingino-firmware",
+  "number": 2445,
+  "group": "thingino-firmware: platform",
+  "depends": [
+   "C1",
+   "A5",
+   "A6",
+   "A8",
+   "A9"
+  ],
+  "waits": "A5, A6, A8 and A9 merged",
+  "pending": []
+ },
+ {
+  "id": "JL12D2",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2446",
+  "repo": "themactep/thingino-firmware",
+  "number": 2446,
+  "group": "Camera profiles",
+  "depends": [
+   "C3b",
+   "C5",
+   "Q1",
+   "Q5"
+  ],
+  "waits": "C3b, C5, Q1 and Q5 merged",
+  "pending": []
+ },
+ {
+  "id": "MCA85",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2447",
+  "repo": "themactep/thingino-firmware",
+  "number": 2447,
+  "group": "Camera profiles",
+  "depends": [
+   "C1",
+   "Q1",
+   "Q5"
+  ],
+  "waits": "C1, Q1 and Q5 merged",
+  "pending": []
+ },
+ {
+  "id": "C120",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2448",
+  "repo": "themactep/thingino-firmware",
+  "number": 2448,
+  "group": "Camera profiles",
+  "depends": [
+   "C5"
+  ],
+  "waits": "C5 merged",
+  "pending": []
+ },
+ {
+  "id": "YMF46D",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2449",
+  "repo": "themactep/thingino-firmware",
+  "number": 2449,
+  "group": "Camera profiles",
+  "depends": [
+   "C5",
+   "A5",
+   "Q1",
+   "Q5"
+  ],
+  "waits": "C5, A5, Q1 and Q5 merged",
+  "pending": []
+ },
+ {
+  "id": "C6",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2450",
+  "repo": "themactep/thingino-firmware",
+  "number": 2450,
+  "group": "WebUI",
+  "depends": [
+   "B2",
+   "A1",
+   "B3"
+  ],
+  "waits": "B2, A1 and B3 merged",
+  "pending": []
+ },
+ {
+  "id": "Q4",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2451",
+  "repo": "themactep/thingino-firmware",
+  "number": 2451,
+  "group": "Detection",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "Q3",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2452",
+  "repo": "themactep/thingino-firmware",
+  "number": 2452,
+  "group": "Detection",
+  "depends": [
+   "Q4",
+   "C1",
+   "A4"
+  ],
+  "waits": "Q4, C1 and A4 merged",
+  "pending": []
+ },
+ {
+  "id": "Q5",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2453",
+  "repo": "themactep/thingino-firmware",
+  "number": 2453,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "",
+  "pending": [
+   {
+    "state": "waiting",
+    "what": "the fixes run on an Ingenic camera"
+   }
+  ]
+ },
+ {
+  "id": "Q5c",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2454",
+  "repo": "themactep/thingino-firmware",
+  "number": 2454,
+  "group": "thingino-firmware: platform",
+  "depends": [
+   "Q5"
+  ],
+  "waits": "{PR:Q5} merged (the ciao twin)",
+  "pending": [
+   {
+    "state": "waiting",
+    "what": "the ciao image on a camera"
+   }
+  ]
+ },
+ {
+  "id": "OV1",
+  "url": "https://github.com/themactep/thingino-onvif/pull/15",
+  "repo": "themactep/thingino-onvif",
+  "number": 15,
+  "group": "PTZ",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "VM1",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2455",
+  "repo": "themactep/thingino-firmware",
+  "number": 2455,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ }
+]
