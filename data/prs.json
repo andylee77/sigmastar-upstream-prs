@@ -437,7 +437,7 @@
   "depends": [
    "Q5"
   ],
-  "waits": "{PR:Q5} merged (the ciao twin)",
+  "waits": "Q5 merged (the ciao twin)",
   "pending": [
    {
     "state": "waiting",
