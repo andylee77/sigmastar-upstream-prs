@@ -454,5 +454,192 @@
   "depends": [],
   "waits": "",
   "pending": []
+ },
+ {
+  "id": "OV2",
+  "url": "https://github.com/themactep/thingino-onvif/pull/16",
+  "repo": "themactep/thingino-onvif",
+  "number": 16,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV2fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2474",
+  "repo": "themactep/thingino-firmware",
+  "number": 2474,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV4",
+  "url": "https://github.com/themactep/thingino-onvif/pull/17",
+  "repo": "themactep/thingino-onvif",
+  "number": 17,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV4fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2475",
+  "repo": "themactep/thingino-firmware",
+  "number": 2475,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV3",
+  "url": "https://github.com/themactep/thingino-onvif/pull/18",
+  "repo": "themactep/thingino-onvif",
+  "number": 18,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [
+   "OV2",
+   "OV4"
+  ],
+  "waits": "OV2 and OV4 merged",
+  "pending": []
+ },
+ {
+  "id": "OV3fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2476",
+  "repo": "themactep/thingino-firmware",
+  "number": 2476,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [
+   "OV2fw",
+   "OV4fw",
+   "OV3"
+  ],
+  "waits": "OV2fw, OV4fw and OV3 merged",
+  "pending": []
+ },
+ {
+  "id": "OV5",
+  "url": "https://github.com/themactep/thingino-onvif/pull/19",
+  "repo": "themactep/thingino-onvif",
+  "number": 19,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV5fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2477",
+  "repo": "themactep/thingino-firmware",
+  "number": 2477,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV6",
+  "url": "https://github.com/themactep/thingino-onvif/pull/20",
+  "repo": "themactep/thingino-onvif",
+  "number": 20,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV6fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2478",
+  "repo": "themactep/thingino-firmware",
+  "number": 2478,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV7",
+  "url": "https://github.com/themactep/thingino-onvif/pull/21",
+  "repo": "themactep/thingino-onvif",
+  "number": 21,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV7fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2479",
+  "repo": "themactep/thingino-firmware",
+  "number": 2479,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV8",
+  "url": "https://github.com/themactep/thingino-onvif/pull/22",
+  "repo": "themactep/thingino-onvif",
+  "number": 22,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV8fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2480",
+  "repo": "themactep/thingino-firmware",
+  "number": 2480,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV9",
+  "url": "https://github.com/themactep/thingino-onvif/pull/23",
+  "repo": "themactep/thingino-onvif",
+  "number": 23,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV9fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2481",
+  "repo": "themactep/thingino-firmware",
+  "number": 2481,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV10",
+  "url": "https://github.com/themactep/thingino-onvif/pull/24",
+  "repo": "themactep/thingino-onvif",
+  "number": 24,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV10fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2482",
+  "repo": "themactep/thingino-firmware",
+  "number": 2482,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
  }
 ]
