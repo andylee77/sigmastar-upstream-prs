@@ -651,5 +651,85 @@
   "depends": [],
   "waits": "",
   "pending": []
+ },
+ {
+  "id": "compy-header-case",
+  "url": "https://github.com/gtxaspec/compy/pull/2",
+  "repo": "gtxaspec/compy",
+  "number": 2,
+  "group": "compy: the RTSP server",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-ci-groups",
+  "url": "https://github.com/gtxaspec/raptor/pull/146",
+  "repo": "gtxaspec/raptor",
+  "number": 146,
+  "group": "raptor: the test suite",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-test-leak",
+  "url": "https://github.com/gtxaspec/raptor/pull/147",
+  "repo": "gtxaspec/raptor",
+  "number": 147,
+  "group": "raptor: the test suite",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "rcd-rtsp",
+  "url": "https://github.com/gtxaspec/raptor/pull/148",
+  "repo": "gtxaspec/raptor",
+  "number": 148,
+  "group": "A1 NVR: RTSP input",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "webui-nav",
+  "url": "https://github.com/themactep/thingino-firmware/pull/1999",
+  "repo": "themactep/thingino-firmware",
+  "number": 1999,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-rtsp-access",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2471",
+  "repo": "themactep/thingino-firmware",
+  "number": 2471,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "sdk-nna-mmap",
+  "url": "https://github.com/thingino/ingenic-sdk/pull/14",
+  "repo": "thingino/ingenic-sdk",
+  "number": 14,
+  "group": "Ingenic SDK",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "sdk-sensor-modes",
+  "url": "https://github.com/thingino/ingenic-sdk/pull/18",
+  "repo": "thingino/ingenic-sdk",
+  "number": 18,
+  "group": "Ingenic SDK",
+  "depends": [],
+  "waits": "",
+  "pending": []
  }
 ]
