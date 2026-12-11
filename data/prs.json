@@ -733,6 +733,31 @@
   "pending": []
  },
  {
+  "id": "OV15",
+  "url": "https://github.com/themactep/thingino-onvif/pull/32",
+  "repo": "themactep/thingino-onvif",
+  "number": 32,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [
+   "OV14"
+  ],
+  "waits": "OV14 merged; #18 and #27 rebased first (the user's go); a camera run on a card that may be written",
+  "pending": []
+ },
+ {
+  "id": "OV15fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2498",
+  "repo": "themactep/thingino-firmware",
+  "number": 2498,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [
+   "OV14fw",
+   "OV15"
+  ],
+  "waits": "OV14fw, OV15 merged and the pin moved past it; the same camera run",
+  "pending": []
+ },
+ {
   "id": "compy-header-case",
   "url": "https://github.com/gtxaspec/compy/pull/2",
   "repo": "gtxaspec/compy",
