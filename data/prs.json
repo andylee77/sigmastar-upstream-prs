@@ -7,6 +7,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "270def0",
   "pending": []
  },
  {
@@ -17,6 +18,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -27,6 +29,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -37,6 +40,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -47,6 +51,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -57,6 +62,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -67,6 +73,7 @@
   "group": "thingino-firmware: platform",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -77,6 +84,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -87,6 +95,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -97,6 +106,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -107,6 +117,7 @@
   "group": "Also in this round (not SigmaStar)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -117,6 +128,7 @@
   "group": "raptor-hal: the Infinity6C backend",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -127,6 +139,7 @@
   "group": "raptor-hal: the Infinity6C backend",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -140,6 +153,7 @@
    "A3"
   ],
   "waits": "A1 and A3 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -152,6 +166,7 @@
    "A4"
   ],
   "waits": "A4 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -164,6 +179,7 @@
    "A4"
   ],
   "waits": "A4 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -176,6 +192,7 @@
    "A4"
   ],
   "waits": "A4 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -188,6 +205,7 @@
    "A4"
   ],
   "waits": "A4 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -200,6 +218,7 @@
    "A4"
   ],
   "waits": "A4 merged",
+  "landed": "",
   "pending": [
    {
     "state": "waiting",
@@ -217,6 +236,7 @@
    "A4"
   ],
   "waits": "A4 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -229,6 +249,7 @@
    "A1"
   ],
   "waits": "A1 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -239,6 +260,7 @@
   "group": "raptor",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -253,6 +275,7 @@
    "B2"
   ],
   "waits": "A4, B1 and B2 merged, and the pin bump",
+  "landed": "",
   "pending": []
  },
  {
@@ -267,6 +290,7 @@
    "Q5"
   ],
   "waits": "C1, Q1 and Q5 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -279,6 +303,7 @@
    "C2"
   ],
   "waits": "C2 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -291,6 +316,7 @@
    "C3a"
   ],
   "waits": "C3a merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -307,6 +333,7 @@
    "A9"
   ],
   "waits": "A5, A6, A8 and A9 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -322,6 +349,7 @@
    "Q5"
   ],
   "waits": "C3b, C5, Q1 and Q5 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -336,6 +364,7 @@
    "Q5"
   ],
   "waits": "C1, Q1 and Q5 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -348,6 +377,7 @@
    "C5"
   ],
   "waits": "C5 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -363,6 +393,7 @@
    "Q5"
   ],
   "waits": "C5, A5, Q1 and Q5 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -377,6 +408,7 @@
    "B3"
   ],
   "waits": "B2, A1 and B3 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -387,6 +419,7 @@
   "group": "Detection",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -401,6 +434,7 @@
    "A4"
   ],
   "waits": "Q4, C1 and A4 merged",
+  "landed": "",
   "pending": []
  },
  {
@@ -411,6 +445,7 @@
   "group": "thingino-firmware: platform",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": [
    {
     "state": "waiting",
@@ -428,6 +463,7 @@
    "Q5"
   ],
   "waits": "Q5 merged (the ciao twin)",
+  "landed": "",
   "pending": [
    {
     "state": "waiting",
@@ -443,6 +479,7 @@
   "group": "PTZ",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -453,6 +490,7 @@
   "group": "WebUI",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -463,6 +501,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -473,6 +512,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -483,6 +523,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -493,6 +534,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -503,6 +545,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "its rebase onto master 971914b (#16 and #17 merged); then ready for review",
+  "landed": "",
   "pending": []
  },
  {
@@ -515,6 +558,7 @@
    "OV3"
   ],
   "waits": "OV3 merged and the thingino-onvif pin moved past it",
+  "landed": "",
   "pending": []
  },
  {
@@ -525,6 +569,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -535,6 +580,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -545,6 +591,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -555,6 +602,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -565,6 +613,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -575,6 +624,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -585,6 +635,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -595,6 +646,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -605,6 +657,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -615,6 +668,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -625,6 +679,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -635,6 +690,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -645,6 +701,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -655,6 +712,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -665,6 +723,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -675,6 +734,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "OV3 merged; a SetRecordingJobMode run on a camera whose card may be written",
+  "landed": "",
   "pending": []
  },
  {
@@ -688,6 +748,7 @@
    "OV14"
   ],
   "waits": "OV3fw, OV14 merged and the pin moved past it; a SetRecordingJobMode run on a camera whose card may be written",
+  "landed": "",
   "pending": []
  },
  {
@@ -698,6 +759,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "b3431c0",
   "pending": []
  },
  {
@@ -708,6 +770,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -718,6 +781,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -728,6 +792,7 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -740,6 +805,7 @@
    "OV14"
   ],
   "waits": "OV14 merged; #18 and #27 rebased first (the user's go); a camera run on a card that may be written",
+  "landed": "",
   "pending": []
  },
  {
@@ -753,6 +819,7 @@
    "OV15"
   ],
   "waits": "OV14fw, OV15 merged and the pin moved past it; the same camera run",
+  "landed": "",
   "pending": []
  },
  {
@@ -763,6 +830,7 @@
   "group": "compy: the RTSP server",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -773,6 +841,7 @@
   "group": "raptor: the test suite",
   "depends": [],
   "waits": "",
+  "landed": "6fbfbec",
   "pending": []
  },
  {
@@ -783,6 +852,7 @@
   "group": "raptor: the test suite",
   "depends": [],
   "waits": "",
+  "landed": "adcbab8",
   "pending": []
  },
  {
@@ -793,6 +863,7 @@
   "group": "A1 NVR: RTSP input",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -803,6 +874,7 @@
   "group": "WebUI",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -813,6 +885,7 @@
   "group": "WebUI",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -823,6 +896,7 @@
   "group": "Ingenic SDK",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  },
  {
@@ -833,6 +907,7 @@
   "group": "Ingenic SDK",
   "depends": [],
   "waits": "",
+  "landed": "",
   "pending": []
  }
 ]

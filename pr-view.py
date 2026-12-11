@@ -7,8 +7,11 @@ send-state.tsv (id and PR URL; send.sh writes it), with its manifest.tsv
 (repo, draft, depends), board.tsv (group, waits_on) and, when present,
 pending.tsv (id, state, what, public, note: a result still to post as a
 comment; state is waiting, in or posted; public is the shared page's
-wording). One read-only GraphQL query per run reads each PR's state, draft,
-mergeability, CI, reviews and comments.
+wording). thingino/records/upstream/landed.tsv (pr, commit, note) names the PRs a
+maintainer landed as commits of his own and then closed (gtxaspec's way for
+raptor): such a PR shows as landed, with its commit, and counts as merged for
+the counts and for what depends on it. One read-only GraphQL query per run
+reads each PR's state, draft, mergeability, CI, reviews and comments.
 
 "Act now" is: a reply from someone else after our last word, changes
 requested, an unresolved review thread, CI failing, a merge conflict, a
@@ -39,6 +42,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HERE, "../../.."))
 SENDS = os.path.join(REPO, "thingino/records/upstream-reviews")
+LANDED = os.path.join(REPO, "thingino/records/upstream/landed.tsv")
 CACHE = os.environ.get("CACHE") or os.environ.get("DEV_CACHE") or ""
 US = {"andylee77"}
 BOARD = "https://github.com/users/andylee77/projects/2"
@@ -78,6 +82,7 @@ def tsv(path):
 
 def load_sends():
     prs = []
+    landed = {r["pr"]: r["commit"] for r in tsv(LANDED)}
     for st in sorted(glob.glob(os.path.join(SENDS, "*/send-state.tsv"))):
         d = os.path.dirname(st)
         man = {r["id"]: r for r in tsv(os.path.join(d, "manifest.tsv"))}
@@ -101,14 +106,15 @@ def load_sends():
                             "group": b.get("group", "-"),
                             "depends": [] if dep in ("-", "") else dep.split(","),
                             "waits": "" if waits in ("-", "") else re.sub(r"\{PR:([^}]+)\}", r"\1", waits),
-                            "pending": pend.get(i, [])})
+                            "pending": pend.get(i, []),
+                            "landed": landed.get(url.split("github.com/")[1].replace("/pull/", "#"), "")})
     return prs
 
 
 def export(prs, path):
     out = []
     for p in prs:
-        q = {k: p[k] for k in ("id", "url", "repo", "number", "group", "depends", "waits")}
+        q = {k: p[k] for k in ("id", "url", "repo", "number", "group", "depends", "waits", "landed")}
         q["pending"] = [{"state": r["state"], "what": r.get("public") or "a camera result, to follow as a comment"}
                         for r in p["pending"] if r["state"] != "posted"]
         out.append(q)
@@ -150,6 +156,12 @@ def ci(g):
                         "pending": "running", "expected": "expected"}.get(st.lower(), st.lower()), failed
 
 
+def is_in(p):
+    """Merged, or closed after its commits landed (landed.tsv)."""
+    g = p["gh"]
+    return bool(g.get("merged") or (g.get("state") == "CLOSED" and p.get("landed")))
+
+
 def analyse(prs):
     by_id = {p["id"]: p for p in prs}
     now = dt.datetime.now(dt.timezone.utc)
@@ -158,6 +170,8 @@ def analyse(prs):
         p["title"] = g.get("title", "(not read)")
         if g.get("merged"):
             p["state"] = "merged"
+        elif g.get("state") == "CLOSED" and p.get("landed"):
+            p["state"] = "landed"
         elif g.get("state") == "CLOSED":
             p["state"] = "closed"
         elif g.get("isDraft"):
@@ -203,10 +217,10 @@ def analyse(prs):
             if g.get("mergeable") == "CONFLICTING":
                 act.append(("conflict", "merge conflict with its base", p["url"]))
             deps = [by_id.get(d) for d in p["depends"]]
-            dead = [d for d, q in zip(p["depends"], deps) if q and q["gh"].get("state") == "CLOSED" and not q["gh"].get("merged")]
+            dead = [d for d, q in zip(p["depends"], deps) if q and q["gh"].get("state") == "CLOSED" and not is_in(q)]
             if dead:
                 act.append(("dep", "depends on closed, unmerged " + ", ".join(dead), p["url"]))
-            if p["state"] == "draft" and p["depends"] and all(q and q["gh"].get("merged") for q in deps):
+            if p["state"] == "draft" and p["depends"] and all(q and is_in(q) for q in deps):
                 act.append(("ready", "every PR it depends on has merged: mark ready?"
                             + (f" (it also waits on: {p['waits']})" if p["waits"] else ""), p["url"]))
         for r in p["pending"]:
@@ -238,7 +252,7 @@ table{width:100%;min-width:960px;table-layout:fixed;border-collapse:collapse;bac
 th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}th{font-size:12px;color:var(--mute);font-weight:600}
 tr:last-child td{border-bottom:0}tr.flag td:first-child{box-shadow:inset 3px 0 var(--actb)}
 .pill{display:inline-block;border-radius:999px;padding:1px 8px;font-size:12px;border:1px solid currentColor;white-space:nowrap}
-.s-ready{color:var(--ready)}.s-draft{color:var(--draft)}.s-merged{color:var(--merged)}.s-closed{color:var(--bad)}
+.s-ready{color:var(--ready)}.s-draft{color:var(--draft)}.s-merged{color:var(--merged)}.s-landed{color:var(--merged)}.s-closed{color:var(--bad)}
 .c-success{color:var(--ok)}.c-failure,.c-error{color:var(--bad)}.c-pending,.c-approval,.c-expected{color:var(--warn)}.c-none{color:var(--mute)}
 .small{font-size:12px}.num{overflow-wrap:normal;white-space:nowrap;font-variant-numeric:tabular-nums}
 """
@@ -253,6 +267,7 @@ def render(prs, when, public=False):
     order = list(dict.fromkeys(["gtxaspec/raptor-hal", "gtxaspec/raptor", "themactep/thingino-firmware",
                                 "themactep/thingino-onvif"] + [p["repo"] for p in prs]))
     cnt = {s: sum(1 for p in prs if p["state"] == s) for s in ("ready", "draft", "merged", "closed")}
+    cnt["merged"] += sum(1 for p in prs if p["state"] == "landed")
     acts = [(p, a) for p in prs for a in p["act"]]
     h = ["<!doctype html><html lang=en><head><meta charset=utf-8>",
          "<meta name=viewport content='width=device-width,initial-scale=1'><meta http-equiv=refresh content=300>",
@@ -263,7 +278,7 @@ def render(prs, when, public=False):
          f"<div class='mute small'>Read from GitHub {esc(when)} &middot; {W['refresh']} &middot; "
          f"<a href='{BOARD}'>the project board</a></div>",
          "<div class=stats>"]
-    for k, lab in [("ready", "ready for review"), ("draft", "drafts"), ("merged", "merged"), ("closed", "closed")]:
+    for k, lab in [("ready", "ready for review"), ("draft", "drafts"), ("merged", "merged or landed"), ("closed", "closed")]:
         h.append(f"<div class=stat><b>{cnt[k]}</b><span>{lab}</span></div>")
     h.append(f"<div class=stat><b>{len(acts)}</b><span>{W['need']}</span></div></div>")
     h.append(f"<h2>{W['act']}</h2>")
@@ -300,7 +315,10 @@ def render(prs, when, public=False):
                 h.append(f"<tr class='{'flag' if p['act'] else ''}'><td class=num><a href='{esc(p['url'])}'>#{p['number']}</a></td>"
                          f"<td>{esc(p['id'])}</td><td>{esc(p['title'])}"
                          + (f"<div class='small mute'>idle {p['idle_days']} d</div>" if p["idle_days"] else "")
-                         + f"</td><td><span class='pill s-{esc(p['state'])}'>{esc(p['state'])}</span></td>"
+                         + f"</td><td><span class='pill s-{esc(p['state'])}'>{esc(p['state'])}</span>"
+                         + (f"<div class=small><a href='https://github.com/{esc(p['repo'])}/commit/{esc(p['landed'])}'>"
+                            f"as {esc(p['landed'][:7])}</a></div>" if p["state"] == "landed" else "")
+                         + "</td>"
                          f"<td><a class='c-{esc(p['ci'])}' href='{esc(p['url'])}/checks'>{esc(p['ci_text'])}</a></td>"
                          f"<td>{rev}</td><td>{last}</td><td>{waits or '<span class=mute>&mdash;</span>'}</td>"
                          f"<td>{pend or '<span class=mute>&mdash;</span>'}</td></tr>")
@@ -315,7 +333,7 @@ def render(prs, when, public=False):
 def report(prs):
     acts = [(p, a) for p in prs for a in p["act"]]
     opn = sum(1 for p in prs if p["state"] in ("ready", "draft"))
-    mer = sum(1 for p in prs if p["state"] == "merged")
+    mer = sum(1 for p in prs if p["state"] in ("merged", "landed"))
     url = os.environ.get("PR_VIEW_URL", "")
     lines = [f"- Upstream PRs (pr-view{', ' + url if url else ''}): {opn} open, {mer} merged, "
              f"{len({id(p) for p, _ in acts})} need us"]
