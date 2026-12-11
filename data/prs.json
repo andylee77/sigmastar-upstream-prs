@@ -505,7 +505,7 @@
    "OV2",
    "OV4"
   ],
-  "waits": "OV2 and OV4 merged",
+  "waits": "its rebase onto master 971914b (#16 and #17 merged); then ready for review",
   "pending": []
  },
  {
@@ -515,11 +515,9 @@
   "number": 2476,
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [
-   "OV2fw",
-   "OV4fw",
    "OV3"
   ],
-  "waits": "OV2fw, OV4fw and OV3 merged",
+  "waits": "OV3 merged and the thingino-onvif pin moved past it",
   "pending": []
  },
  {
@@ -650,6 +648,51 @@
   "group": "ONVIF: thingino-onvif fixes (every platform)",
   "depends": [],
   "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV12",
+  "url": "https://github.com/themactep/thingino-onvif/pull/25",
+  "repo": "themactep/thingino-onvif",
+  "number": 25,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV13",
+  "url": "https://github.com/themactep/thingino-onvif/pull/26",
+  "repo": "themactep/thingino-onvif",
+  "number": 26,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV14",
+  "url": "https://github.com/themactep/thingino-onvif/pull/27",
+  "repo": "themactep/thingino-onvif",
+  "number": 27,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [
+   "OV3"
+  ],
+  "waits": "OV3 merged; a SetRecordingJobMode run on a camera whose card may be written",
+  "pending": []
+ },
+ {
+  "id": "OV14fw",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2489",
+  "repo": "themactep/thingino-firmware",
+  "number": 2489,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [
+   "OV3fw",
+   "OV14"
+  ],
+  "waits": "OV3fw, OV14 merged and the pin moved past it; a SetRecordingJobMode run on a camera whose card may be written",
   "pending": []
  },
  {
