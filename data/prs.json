@@ -641,5 +641,15 @@
   "depends": [],
   "waits": "",
   "pending": []
+ },
+ {
+  "id": "OV11",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2483",
+  "repo": "themactep/thingino-firmware",
+  "number": 2483,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
  }
 ]
