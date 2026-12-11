@@ -801,9 +801,7 @@
   "repo": "themactep/thingino-onvif",
   "number": 32,
   "group": "ONVIF: thingino-onvif fixes (every platform)",
-  "depends": [
-   "OV14"
-  ],
+  "depends": [],
   "waits": "OV14 merged; #18 and #27 rebased first (the user's go); a camera run on a card that may be written",
   "landed": "",
   "pending": []
