@@ -696,6 +696,16 @@
   "pending": []
  },
  {
+  "id": "OVCI",
+  "url": "https://github.com/themactep/thingino-onvif/pull/28",
+  "repo": "themactep/thingino-onvif",
+  "number": 28,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
   "id": "compy-header-case",
   "url": "https://github.com/gtxaspec/compy/pull/2",
   "repo": "gtxaspec/compy",
