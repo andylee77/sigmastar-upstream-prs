@@ -673,9 +673,7 @@
   "repo": "themactep/thingino-onvif",
   "number": 27,
   "group": "ONVIF: thingino-onvif fixes (every platform)",
-  "depends": [
-   "OV3"
-  ],
+  "depends": [],
   "waits": "OV3 merged; a SetRecordingJobMode run on a camera whose card may be written",
   "pending": []
  },
