@@ -174,8 +174,14 @@ def analyse(prs):
             events.append((r["submittedAt"] or "", (r.get("author") or {}).get("login", "?"), "review " + r["state"].lower().replace("_", " "), r["url"], is_bot(r.get("author"))))
         events.sort()
         ours = [e[0] for e in events if e[1] in US]
-        last_us = max(ours + [g.get("createdAt", "")]) if g else ""
+        # a push answers too: the head commit's date counts as our last word
+        heads = (g.get("commits") or {}).get("nodes") or []
+        pushed = (heads[0]["commit"].get("committedDate") or "") if heads else ""
+        last_us = max(ours + [g.get("createdAt", ""), pushed]) if g else ""
         theirs = [e for e in events if e[1] not in US and not e[4]]
+        # an approval asks nothing of us; a change request is the review rule's
+        to_answer = [e for e in theirs if e[2] not in ("review approved", "review changes requested")]
+        asked = [e[0] for e in theirs if e[2] == "review changes requested"]
         p["last_them"] = theirs[-1] if theirs else None
         p["comments"] = (g.get("comments") or {}).get("totalCount", 0) + (g.get("reviews") or {}).get("totalCount", 0)
         p["unresolved"] = sum(1 for t in ((g.get("reviewThreads") or {}).get("nodes") or []) if not t["isResolved"])
@@ -184,11 +190,11 @@ def analyse(prs):
         p["updated"] = upd or ""
         act = []
         if p["state"] in ("ready", "draft"):
-            unanswered = [e for e in theirs if e[0] > last_us]
+            unanswered = [e for e in to_answer if e[0] > last_us]
             if unanswered:
                 e = unanswered[-1]
                 act.append(("reply", f"{e[1]} ({e[2]}) after {W['last']}", e[3]))
-            if g.get("reviewDecision") == "CHANGES_REQUESTED":
+            if g.get("reviewDecision") == "CHANGES_REQUESTED" and (not asked or max(asked) > last_us):
                 act.append(("review", "changes requested", p["url"]))
             if p["unresolved"]:
                 act.append(("review", f"{p['unresolved']} unresolved review thread(s)", p["url"] + "/files"))
