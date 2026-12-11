@@ -501,10 +501,7 @@
   "repo": "themactep/thingino-onvif",
   "number": 18,
   "group": "ONVIF: thingino-onvif fixes (every platform)",
-  "depends": [
-   "OV2",
-   "OV4"
-  ],
+  "depends": [],
   "waits": "its rebase onto master 971914b (#16 and #17 merged); then ready for review",
   "pending": []
  },
