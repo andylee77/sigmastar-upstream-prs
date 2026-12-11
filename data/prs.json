@@ -152,12 +152,7 @@
    "A4"
   ],
   "waits": "A4 merged",
-  "pending": [
-   {
-    "state": "waiting",
-    "what": "the daylight ring count on an outdoor camera"
-   }
-  ]
+  "pending": []
  },
  {
   "id": "A6",
