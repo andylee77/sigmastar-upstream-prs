@@ -703,6 +703,36 @@
   "pending": []
  },
  {
+  "id": "OV20",
+  "url": "https://github.com/themactep/thingino-onvif/pull/29",
+  "repo": "themactep/thingino-onvif",
+  "number": 29,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV21",
+  "url": "https://github.com/themactep/thingino-onvif/pull/30",
+  "repo": "themactep/thingino-onvif",
+  "number": 30,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
+  "id": "OV22",
+  "url": "https://github.com/themactep/thingino-onvif/pull/31",
+  "repo": "themactep/thingino-onvif",
+  "number": 31,
+  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "depends": [],
+  "waits": "",
+  "pending": []
+ },
+ {
   "id": "compy-header-case",
   "url": "https://github.com/gtxaspec/compy/pull/2",
   "repo": "gtxaspec/compy",
