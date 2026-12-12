@@ -1071,5 +1071,16 @@
   "waits": "thingino/thingino-motors#6, themactep/thingino-firmware#2500",
   "landed": "",
   "pending": []
+ },
+ {
+  "id": "cam4-led-active-low",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2512",
+  "repo": "themactep/thingino-firmware",
+  "number": 2512,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
  }
 ]
