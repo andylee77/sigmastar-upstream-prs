@@ -824,9 +824,9 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/3",
   "repo": "gtxaspec/raptor-docs",
   "number": 3,
-  "group": "-",
+  "group": "raptor",
   "depends": [],
-  "waits": "",
+  "waits": "B2 merged",
   "landed": "",
   "pending": []
  },
@@ -970,6 +970,61 @@
   "group": "PTZ: the TMI8152 motor driver",
   "depends": [],
   "waits": "sstepansky/tmi8152-spi-dev#2, themactep/thingino-firmware#2501",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-ric-probe",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/1",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 1,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "gtxaspec/raptor#138",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-model-lookup",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/2",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 2,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "gtxaspec/raptor#141",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "scriba-wasm-dir",
+  "url": "https://github.com/themactep/scriba/pull/35",
+  "repo": "themactep/scriba",
+  "number": 35,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "scriba-ci-chrome",
+  "url": "https://github.com/themactep/scriba/pull/36",
+  "repo": "themactep/scriba",
+  "number": 36,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "toolchain-cortex-a7",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2472",
+  "repo": "themactep/thingino-firmware",
+  "number": 2472,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "",
   "landed": "",
   "pending": []
  }
