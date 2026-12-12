@@ -1082,5 +1082,38 @@
   "waits": "",
   "landed": "",
   "pending": []
+ },
+ {
+  "id": "agent-json-escape",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2513",
+  "repo": "themactep/thingino-firmware",
+  "number": 2513,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "tmi8152-stop-at-idle",
+  "url": "https://github.com/sstepansky/tmi8152-spi-dev/pull/3",
+  "repo": "sstepansky/tmi8152-spi-dev",
+  "number": 3,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "tmi8152-inverted-count",
+  "url": "https://github.com/sstepansky/tmi8152-spi-dev/pull/4",
+  "repo": "sstepansky/tmi8152-spi-dev",
+  "number": 4,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
  }
 ]
