@@ -928,5 +928,49 @@
   "waits": "",
   "landed": "",
   "pending": []
+ },
+ {
+  "id": "motors-homing-invert",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2500",
+  "repo": "themactep/thingino-firmware",
+  "number": 2500,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "onvif-invert-once",
+  "url": "https://github.com/themactep/thingino-onvif/pull/33",
+  "repo": "themactep/thingino-onvif",
+  "number": 33,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "c210-motors-range",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2501",
+  "repo": "themactep/thingino-firmware",
+  "number": 2501,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2500",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "c210-spwm-pin",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2502",
+  "repo": "themactep/thingino-firmware",
+  "number": 2502,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "sstepansky/tmi8152-spi-dev#2, themactep/thingino-firmware#2501",
+  "landed": "",
+  "pending": []
  }
 ]
