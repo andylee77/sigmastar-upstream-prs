@@ -1115,5 +1115,16 @@
   "waits": "",
   "landed": "",
   "pending": []
+ },
+ {
+  "id": "raptor-detect-backend",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2511",
+  "repo": "themactep/thingino-firmware",
+  "number": 2511,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
  }
 ]
