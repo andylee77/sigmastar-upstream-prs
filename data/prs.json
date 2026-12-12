@@ -1148,5 +1148,49 @@
   "waits": "",
   "landed": "",
   "pending": []
+ },
+ {
+  "id": "motors-post-body",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2516",
+  "repo": "themactep/thingino-firmware",
+  "number": 2516,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "timps-motors-post-body",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2517",
+  "repo": "themactep/thingino-firmware",
+  "number": 2517,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "cam4-sd-cd",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2518",
+  "repo": "themactep/thingino-firmware",
+  "number": 2518,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "automount-no-kill",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2519",
+  "repo": "themactep/thingino-firmware",
+  "number": 2519,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
  }
 ]
