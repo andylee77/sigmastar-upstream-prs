@@ -907,5 +907,16 @@
   "waits": "",
   "landed": "",
   "pending": []
+ },
+ {
+  "id": "tmi8152-spwm",
+  "url": "https://github.com/sstepansky/tmi8152-spi-dev/pull/2",
+  "repo": "sstepansky/tmi8152-spi-dev",
+  "number": 2,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
  }
 ]
