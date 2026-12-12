@@ -1126,5 +1126,27 @@
   "waits": "",
   "landed": "",
   "pending": []
+ },
+ {
+  "id": "webui-fm-json-escape",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2514",
+  "repo": "themactep/thingino-firmware",
+  "number": 2514,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "timps-timelapse-json-escape",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2515",
+  "repo": "themactep/thingino-firmware",
+  "number": 2515,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
  }
 ]
