@@ -149,10 +149,9 @@
   "number": 36,
   "group": "raptor-hal: the Infinity6C backend",
   "depends": [
-   "A1",
-   "A3"
+   "A1"
   ],
-  "waits": "A1 and A3 merged",
+  "waits": "A1 merged",
   "landed": "",
   "pending": []
  },
