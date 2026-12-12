@@ -128,7 +128,7 @@
   "group": "raptor-hal: the Infinity6C backend",
   "depends": [],
   "waits": "",
-  "landed": "",
+  "landed": "1f3c4d0",
   "pending": []
  },
  {
@@ -248,7 +248,7 @@
    "A1"
   ],
   "waits": "A1 merged",
-  "landed": "",
+  "landed": "2820a7f",
   "pending": []
  },
  {
@@ -406,7 +406,7 @@
    "A1",
    "B3"
   ],
-  "waits": "B2, A1 and B3 merged",
+  "waits": "B2, A1 and B3 merged, and master's raptor and raptor-hal pins past them",
   "landed": "",
   "pending": []
  },
