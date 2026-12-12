@@ -1194,6 +1194,17 @@
   "pending": []
  },
  {
+  "id": "t41-pwm-kernel",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2523",
+  "repo": "themactep/thingino-firmware",
+  "number": 2523,
+  "group": "Also in this round (not SigmaStar)",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
