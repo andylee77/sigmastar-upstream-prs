@@ -1192,5 +1192,43 @@
   "waits": "",
   "landed": "",
   "pending": []
+ },
+ {
+  "id": "cleanroom-headers",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2520",
+  "repo": "themactep/thingino-firmware",
+  "number": 2520,
+  "group": "SigmaStar: the clean-room rewrite",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "cleanroom-sdk",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2522",
+  "repo": "themactep/thingino-firmware",
+  "number": 2522,
+  "group": "SigmaStar: the clean-room rewrite",
+  "depends": [
+   "cleanroom-headers"
+  ],
+  "waits": "#2520 merged",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "cleanroom-sc438hai",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2521",
+  "repo": "themactep/thingino-firmware",
+  "number": 2521,
+  "group": "SigmaStar: the clean-room rewrite",
+  "depends": [
+   "cleanroom-sdk",
+   "cleanroom-headers"
+  ],
+  "waits": "#2520 and #2522 merged, and a run on the Tapo C120 (out of service)",
+  "landed": "",
+  "pending": []
  }
 ]
