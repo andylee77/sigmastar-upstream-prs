@@ -1027,5 +1027,49 @@
   "waits": "",
   "landed": "",
   "pending": []
+ },
+ {
+  "id": "webui-restart-notice",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2504",
+  "repo": "themactep/thingino-firmware",
+  "number": 2504,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "webui-prettier-check",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2505",
+  "repo": "themactep/thingino-firmware",
+  "number": 2505,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "motors-image-flips",
+  "url": "https://github.com/thingino/thingino-motors/pull/6",
+  "repo": "thingino/thingino-motors",
+  "number": 6,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "ptz-mounting-position",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2506",
+  "repo": "themactep/thingino-firmware",
+  "number": 2506,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "thingino/thingino-motors#6, themactep/thingino-firmware#2500",
+  "landed": "",
+  "pending": []
  }
 ]
