@@ -1205,6 +1205,72 @@
   "pending": []
  },
  {
+  "id": "docs-scl-ring",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/7",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 7,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "gtxaspec/raptor-hal#37",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-ae-max-shutter",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/8",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 8,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "gtxaspec/raptor-hal#38",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-venc-rc-extras",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/9",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 9,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "gtxaspec/raptor-hal#39",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-orient-at",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/10",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 10,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "gtxaspec/raptor-hal#40",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-sub-source",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/11",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 11,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "gtxaspec/raptor-hal#41",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-recording-page",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2535",
+  "repo": "themactep/thingino-firmware",
+  "number": 2535,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
