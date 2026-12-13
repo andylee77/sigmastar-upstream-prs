@@ -1238,7 +1238,7 @@
    "cleanroom-sdk",
    "cleanroom-headers"
   ],
-  "waits": "#2520 and #2522 merged, and a run on the Tapo C120 (out of service)",
+  "waits": "the user's go for the revision (C120 run done 2026-12-12; text r3 in review)",
   "landed": "",
   "pending": []
  }
