@@ -285,10 +285,9 @@
   "group": "Camera profiles",
   "depends": [
    "C1",
-   "Q1",
-   "Q5"
+   "Q1"
   ],
-  "waits": "C1, Q1 and Q5 merged",
+  "waits": "C1 and Q1 merged, and the Infinity6C U-Boot and Linux 7.4 work",
   "landed": "",
   "pending": []
  },
@@ -344,10 +343,9 @@
   "depends": [
    "C3b",
    "C5",
-   "Q1",
-   "Q5"
+   "Q1"
   ],
-  "waits": "C3b, C5, Q1 and Q5 merged",
+  "waits": "C3b, C5 and Q1 merged, and the Infinity6C U-Boot and Linux 7.4 work",
   "landed": "",
   "pending": []
  },
@@ -359,10 +357,9 @@
   "group": "Camera profiles",
   "depends": [
    "C1",
-   "Q1",
-   "Q5"
+   "Q1"
   ],
-  "waits": "C1, Q1 and Q5 merged",
+  "waits": "C1 and Q1 merged, and the Infinity6C U-Boot and Linux 7.4 work",
   "landed": "",
   "pending": []
  },
@@ -388,10 +385,9 @@
   "depends": [
    "C5",
    "A5",
-   "Q1",
-   "Q5"
+   "Q1"
   ],
-  "waits": "C5, A5, Q1 and Q5 merged",
+  "waits": "C5, A5 and Q1 merged, and the Infinity6C U-Boot and Linux 7.4 work",
   "landed": "",
   "pending": []
  },
@@ -1062,13 +1058,24 @@
   "pending": []
  },
  {
+  "id": "motors-legacy-flips",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2617",
+  "repo": "themactep/thingino-firmware",
+  "number": 2617,
+  "group": "PTZ: the TMI8152 motor driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "ptz-mounting-position",
   "url": "https://github.com/themactep/thingino-firmware/pull/2506",
   "repo": "themactep/thingino-firmware",
   "number": 2506,
   "group": "PTZ: the TMI8152 motor driver",
   "depends": [],
-  "waits": "thingino/thingino-motors#6, themactep/thingino-firmware#2500",
+  "waits": "themactep/thingino-firmware#2617, themactep/thingino-firmware#2500",
   "landed": "",
   "pending": []
  },
