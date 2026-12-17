@@ -190,7 +190,7 @@
   "depends": [
    "A4"
   ],
-  "waits": "A4 merged",
+  "waits": "",
   "landed": "",
   "pending": []
  },
@@ -203,7 +203,7 @@
   "depends": [
    "A4"
   ],
-  "waits": "A4 merged",
+  "waits": "",
   "landed": "",
   "pending": []
  },
@@ -1265,6 +1265,17 @@
   "repo": "themactep/thingino-firmware",
   "number": 2535,
   "group": "WebUI",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "sigmastar-kernel-branch",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2616",
+  "repo": "themactep/thingino-firmware",
+  "number": 2616,
+  "group": "SigmaStar: the kernel",
   "depends": [],
   "waits": "",
   "landed": "",
