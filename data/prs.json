@@ -1075,7 +1075,7 @@
   "number": 2506,
   "group": "PTZ: the TMI8152 motor driver",
   "depends": [],
-  "waits": "themactep/thingino-firmware#2617, themactep/thingino-firmware#2500",
+  "waits": "thingino/thingino-motors#6, themactep/thingino-firmware#2617, themactep/thingino-firmware#2500",
   "landed": "",
   "pending": []
  },
