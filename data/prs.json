@@ -938,9 +938,9 @@
  },
  {
   "id": "onvif-invert-once",
-  "url": "https://github.com/themactep/thingino-onvif/pull/33",
-  "repo": "themactep/thingino-onvif",
-  "number": 33,
+  "url": "https://github.com/thingino/thingino-onvif/pull/1",
+  "repo": "thingino/thingino-onvif",
+  "number": 1,
   "group": "PTZ: the TMI8152 motor driver",
   "depends": [],
   "waits": "",
