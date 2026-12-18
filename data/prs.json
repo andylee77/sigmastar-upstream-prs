@@ -1289,6 +1289,17 @@
   "pending": []
  },
  {
+  "id": "webui-quiet-save",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2624",
+  "repo": "themactep/thingino-firmware",
+  "number": 2624,
+  "group": "-",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
