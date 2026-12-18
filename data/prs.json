@@ -1300,6 +1300,28 @@
   "pending": []
  },
  {
+  "id": "rmr-stalled",
+  "url": "https://github.com/gtxaspec/raptor/pull/162",
+  "repo": "gtxaspec/raptor",
+  "number": 162,
+  "group": "-",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-rmr-stalled",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/14",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 14,
+  "group": "-",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
