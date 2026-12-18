@@ -1322,6 +1322,17 @@
   "pending": []
  },
  {
+  "id": "automount-swap",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2633",
+  "repo": "themactep/thingino-firmware",
+  "number": 2633,
+  "group": "thingino-system: SD cards",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
