@@ -1377,6 +1377,28 @@
   "pending": []
  },
  {
+  "id": "i6c-image-controls",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/45",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 45,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-i6c-image-controls",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/17",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 17,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "gtxaspec/raptor-hal#45",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
