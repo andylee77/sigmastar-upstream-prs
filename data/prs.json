@@ -1432,6 +1432,17 @@
   "pending": []
  },
  {
+  "id": "raptor-setres-jpeg",
+  "url": "https://github.com/gtxaspec/raptor/pull/166",
+  "repo": "gtxaspec/raptor",
+  "number": 166,
+  "group": "raptor: stream sizes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
