@@ -1355,6 +1355,28 @@
   "pending": []
  },
  {
+  "id": "raptor-stream-size",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2635",
+  "repo": "themactep/thingino-firmware",
+  "number": 2635,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-stream-nojpeg",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2636",
+  "repo": "themactep/thingino-firmware",
+  "number": 2636,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2635",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
