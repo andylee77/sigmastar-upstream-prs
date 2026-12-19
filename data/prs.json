@@ -1399,6 +1399,39 @@
   "pending": []
  },
  {
+  "id": "raptor-wb-gain-range",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2639",
+  "repo": "themactep/thingino-firmware",
+  "number": 2639,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2450, gtxaspec/raptor-hal#45",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "sysupgrade-helper-order",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2634",
+  "repo": "themactep/thingino-firmware",
+  "number": 2634,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "sysupgrade-watchdog-reset",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2640",
+  "repo": "themactep/thingino-firmware",
+  "number": 2640,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2634",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
