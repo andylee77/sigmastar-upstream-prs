@@ -1333,6 +1333,28 @@
   "pending": []
  },
  {
+  "id": "atbm-sdio-cache-606x-c",
+  "url": "https://github.com/gtxaspec/atbm-wifi/pull/18",
+  "repo": "gtxaspec/atbm-wifi",
+  "number": 18,
+  "group": "Wi-Fi: the atbm driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "atbm-sdio-cache-606x",
+  "url": "https://github.com/gtxaspec/atbm-wifi/pull/19",
+  "repo": "gtxaspec/atbm-wifi",
+  "number": 19,
+  "group": "Wi-Fi: the atbm driver",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
