@@ -1443,6 +1443,39 @@
   "pending": []
  },
  {
+  "id": "rmr-full-card",
+  "url": "https://github.com/gtxaspec/raptor/pull/165",
+  "repo": "gtxaspec/raptor",
+  "number": 165,
+  "group": "rmr: a full card",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-rmr-lock-pending",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/16",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 16,
+  "group": "rmr: a full card",
+  "depends": [],
+  "waits": "gtxaspec/raptor#165",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "rmr-loop-default",
+  "url": "https://github.com/gtxaspec/raptor/pull/168",
+  "repo": "gtxaspec/raptor",
+  "number": 168,
+  "group": "rmr: a full card",
+  "depends": [],
+  "waits": "gtxaspec/raptor#165",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
