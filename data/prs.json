@@ -1476,6 +1476,17 @@
   "pending": []
  },
  {
+  "id": "docs-rmr-min-free-pct",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/18",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 18,
+  "group": "rmr: a full card",
+  "depends": [],
+  "waits": "gtxaspec/raptor#168",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
