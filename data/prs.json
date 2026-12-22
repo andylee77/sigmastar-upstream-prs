@@ -1487,6 +1487,28 @@
   "pending": []
  },
  {
+  "id": "sysupgrade-ram-root",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2682",
+  "repo": "themactep/thingino-firmware",
+  "number": 2682,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2640",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "sigmastar-sysupgrade",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2683",
+  "repo": "themactep/thingino-firmware",
+  "number": 2683,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2682",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
