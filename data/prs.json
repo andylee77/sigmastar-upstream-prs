@@ -1509,6 +1509,17 @@
   "pending": []
  },
  {
+  "id": "raptor-recording-free-share",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2686",
+  "repo": "themactep/thingino-firmware",
+  "number": 2686,
+  "group": "WebUI",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2535, gtxaspec/raptor#168",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
