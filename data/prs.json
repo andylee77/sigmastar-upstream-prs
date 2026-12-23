@@ -1388,6 +1388,17 @@
   "pending": []
  },
  {
+  "id": "i6c-vbr-bitrate",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/46",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 46,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "docs-i6c-image-controls",
   "url": "https://github.com/gtxaspec/raptor-docs/pull/17",
   "repo": "gtxaspec/raptor-docs",
