@@ -1520,6 +1520,94 @@
   "pending": []
  },
  {
+  "id": "sigmastar-mainline-uboot",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2689",
+  "repo": "themactep/thingino-firmware",
+  "number": 2689,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "sysupgrade-rootfs-padding",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2690",
+  "repo": "themactep/thingino-firmware",
+  "number": 2690,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2682",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "profile-mcf46d",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2691",
+  "repo": "themactep/thingino-firmware",
+  "number": 2691,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2445",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "profile-c120",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2692",
+  "repo": "themactep/thingino-firmware",
+  "number": 2692,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2445, gtxaspec/raptor-hal#40",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "profile-mca85",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2693",
+  "repo": "themactep/thingino-firmware",
+  "number": 2693,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2636",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "profile-n801b",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2695",
+  "repo": "themactep/thingino-firmware",
+  "number": 2695,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2636",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "profile-n803",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2697",
+  "repo": "themactep/thingino-firmware",
+  "number": 2697,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2636, themactep/thingino-firmware#2443",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "profile-mcl12d2",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2698",
+  "repo": "themactep/thingino-firmware",
+  "number": 2698,
+  "group": "thingino-firmware: platform",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2445, themactep/thingino-firmware#2636, themactep/thingino-firmware#2444",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
