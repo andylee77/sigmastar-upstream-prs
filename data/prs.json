@@ -1376,7 +1376,7 @@
   "number": 2535,
   "group": "Recording",
   "depends": [],
-  "waits": "",
+  "waits": "more page updates in progress",
   "landed": "",
   "quiet": "",
   "pending": []
