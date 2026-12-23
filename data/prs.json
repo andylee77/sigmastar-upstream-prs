@@ -1874,6 +1874,18 @@
   "pending": []
  },
  {
+  "id": "rmr-events",
+  "url": "https://github.com/gtxaspec/raptor/pull/171",
+  "repo": "gtxaspec/raptor",
+  "number": 171,
+  "group": "Recording",
+  "depends": [],
+  "waits": "gtxaspec/raptor#164",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
