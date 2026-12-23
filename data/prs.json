@@ -1641,6 +1641,28 @@
   "pending": []
  },
  {
+  "id": "i6c-privacy-snapshots",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/47",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 47,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-privacy-restart",
+  "url": "https://github.com/gtxaspec/raptor/pull/170",
+  "repo": "gtxaspec/raptor",
+  "number": 170,
+  "group": "raptor-hal: the Infinity6C backend",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
