@@ -4,10 +4,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/137",
   "repo": "gtxaspec/raptor",
   "number": 137,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "270def0",
+  "quiet": "",
   "pending": []
  },
  {
@@ -15,10 +16,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/138",
   "repo": "gtxaspec/raptor",
   "number": 138,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "ae8a767",
+  "quiet": "",
   "pending": []
  },
  {
@@ -26,10 +28,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/139",
   "repo": "gtxaspec/raptor",
   "number": 139,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Recording",
   "depends": [],
   "waits": "",
   "landed": "5cc0b8c",
+  "quiet": "",
   "pending": []
  },
  {
@@ -37,10 +40,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/140",
   "repo": "gtxaspec/raptor",
   "number": 140,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Recording",
   "depends": [],
   "waits": "",
   "landed": "2e38d6c",
+  "quiet": "",
   "pending": []
  },
  {
@@ -48,10 +52,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/141",
   "repo": "gtxaspec/raptor",
   "number": 141,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "On-camera detection",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "2026-12-18",
   "pending": []
  },
  {
@@ -59,10 +64,11 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/33",
   "repo": "gtxaspec/raptor-hal",
   "number": 33,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "On-camera detection",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -70,10 +76,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2436",
   "repo": "themactep/thingino-firmware",
   "number": 2436,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -81,10 +88,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2437",
   "repo": "themactep/thingino-firmware",
   "number": 2437,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -92,10 +100,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2438",
   "repo": "themactep/thingino-firmware",
   "number": 2438,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -103,10 +112,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2439",
   "repo": "themactep/thingino-firmware",
   "number": 2439,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -114,10 +124,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2440",
   "repo": "themactep/thingino-firmware",
   "number": 2440,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -125,10 +136,11 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/34",
   "repo": "gtxaspec/raptor-hal",
   "number": 34,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "",
   "landed": "1f3c4d0",
+  "quiet": "",
   "pending": []
  },
  {
@@ -136,10 +148,11 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/35",
   "repo": "gtxaspec/raptor-hal",
   "number": 35,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -147,12 +160,13 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/36",
   "repo": "gtxaspec/raptor-hal",
   "number": 36,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [
    "A1"
   ],
-  "waits": "A1 merged",
+  "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -160,12 +174,13 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/37",
   "repo": "gtxaspec/raptor-hal",
   "number": 37,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [
    "A4"
   ],
-  "waits": "A4 merged",
+  "waits": "",
   "landed": "d066b9c",
+  "quiet": "",
   "pending": []
  },
  {
@@ -173,12 +188,13 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/38",
   "repo": "gtxaspec/raptor-hal",
   "number": 38,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [
    "A4"
   ],
-  "waits": "A4 merged",
+  "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -186,12 +202,13 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/39",
   "repo": "gtxaspec/raptor-hal",
   "number": 39,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [
    "A4"
   ],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -199,12 +216,13 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/40",
   "repo": "gtxaspec/raptor-hal",
   "number": 40,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [
    "A4"
   ],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -212,30 +230,27 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/41",
   "repo": "gtxaspec/raptor-hal",
   "number": 41,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [
    "A4"
   ],
-  "waits": "A4 merged",
+  "waits": "",
   "landed": "",
-  "pending": [
-   {
-    "state": "waiting",
-    "what": "a day's soak of the frame-mode sub stream on a PTZ camera"
-   }
-  ]
+  "quiet": "",
+  "pending": []
  },
  {
   "id": "B1",
   "url": "https://github.com/gtxaspec/raptor/pull/142",
   "repo": "gtxaspec/raptor",
   "number": 142,
-  "group": "raptor",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [
    "A4"
   ],
   "waits": "A4 merged",
   "landed": "84b2b8d",
+  "quiet": "",
   "pending": []
  },
  {
@@ -243,12 +258,13 @@
   "url": "https://github.com/gtxaspec/raptor/pull/143",
   "repo": "gtxaspec/raptor",
   "number": 143,
-  "group": "raptor",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [
    "A1"
   ],
   "waits": "A1 merged",
   "landed": "2820a7f",
+  "quiet": "",
   "pending": []
  },
  {
@@ -256,10 +272,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/144",
   "repo": "gtxaspec/raptor",
   "number": 144,
-  "group": "raptor",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "",
   "landed": "199f84d",
+  "quiet": "",
   "pending": []
  },
  {
@@ -267,14 +284,15 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2441",
   "repo": "themactep/thingino-firmware",
   "number": 2441,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [
    "A4",
    "B1",
    "B2"
   ],
-  "waits": "A4, B1 and B2 merged, and the pin bump",
+  "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -282,13 +300,14 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2442",
   "repo": "themactep/thingino-firmware",
   "number": 2442,
-  "group": "Camera profiles",
+  "group": "SigmaStar: camera profiles",
   "depends": [
    "C1",
    "Q1"
   ],
   "waits": "C1 and Q1 merged, and the Infinity6C U-Boot and Linux 7.4 work",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -296,12 +315,13 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2443",
   "repo": "themactep/thingino-firmware",
   "number": 2443,
-  "group": "PTZ",
+  "group": "SigmaStar: PTZ lens boards",
   "depends": [
    "C1"
   ],
-  "waits": "C1 merged",
+  "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -309,12 +329,13 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2444",
   "repo": "themactep/thingino-firmware",
   "number": 2444,
-  "group": "PTZ",
+  "group": "SigmaStar: PTZ lens boards",
   "depends": [
    "C3a"
   ],
-  "waits": "C3a merged",
+  "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -322,7 +343,7 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2445",
   "repo": "themactep/thingino-firmware",
   "number": 2445,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [
    "C1",
    "A5",
@@ -330,8 +351,9 @@
    "A8",
    "A9"
   ],
-  "waits": "A5, A6, A8 and A9 merged",
+  "waits": "gtxaspec/raptor-hal#38, gtxaspec/raptor-hal#40, gtxaspec/raptor-hal#41",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -339,7 +361,7 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2446",
   "repo": "themactep/thingino-firmware",
   "number": 2446,
-  "group": "Camera profiles",
+  "group": "SigmaStar: camera profiles",
   "depends": [
    "C3b",
    "C5",
@@ -347,6 +369,7 @@
   ],
   "waits": "C3b, C5 and Q1 merged, and the Infinity6C U-Boot and Linux 7.4 work",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -354,13 +377,14 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2447",
   "repo": "themactep/thingino-firmware",
   "number": 2447,
-  "group": "Camera profiles",
+  "group": "SigmaStar: camera profiles",
   "depends": [
    "C1",
    "Q1"
   ],
   "waits": "C1 and Q1 merged, and the Infinity6C U-Boot and Linux 7.4 work",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -368,12 +392,13 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2448",
   "repo": "themactep/thingino-firmware",
   "number": 2448,
-  "group": "Camera profiles",
+  "group": "SigmaStar: camera profiles",
   "depends": [
    "C5"
   ],
   "waits": "C5 merged",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -381,7 +406,7 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2449",
   "repo": "themactep/thingino-firmware",
   "number": 2449,
-  "group": "Camera profiles",
+  "group": "SigmaStar: camera profiles",
   "depends": [
    "C5",
    "A5",
@@ -389,6 +414,7 @@
   ],
   "waits": "C5, A5 and Q1 merged, and the Infinity6C U-Boot and Linux 7.4 work",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -396,7 +422,7 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2450",
   "repo": "themactep/thingino-firmware",
   "number": 2450,
-  "group": "WebUI",
+  "group": "WebUI: image, stream and access pages",
   "depends": [
    "B2",
    "A1",
@@ -404,6 +430,7 @@
   ],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -411,10 +438,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2451",
   "repo": "themactep/thingino-firmware",
   "number": 2451,
-  "group": "Detection",
+  "group": "On-camera detection",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -422,7 +450,7 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2452",
   "repo": "themactep/thingino-firmware",
   "number": 2452,
-  "group": "Detection",
+  "group": "On-camera detection",
   "depends": [
    "Q4",
    "C1",
@@ -430,6 +458,7 @@
   ],
   "waits": "themactep/thingino-firmware#2441, gtxaspec/raptor#128, gtxaspec/raptor#129, gtxaspec/raptor#169, gtxaspec/raptor-hal#25, gtxaspec/raptor-hal#43",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -437,10 +466,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2453",
   "repo": "themactep/thingino-firmware",
   "number": 2453,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": [
    {
     "state": "waiting",
@@ -453,12 +483,13 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2454",
   "repo": "themactep/thingino-firmware",
   "number": 2454,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [
    "Q5"
   ],
   "waits": "Q5 merged (the ciao twin)",
   "landed": "",
+  "quiet": "",
   "pending": [
    {
     "state": "waiting",
@@ -471,10 +502,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/15",
   "repo": "themactep/thingino-onvif",
   "number": 15,
-  "group": "PTZ",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -482,10 +514,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2455",
   "repo": "themactep/thingino-firmware",
   "number": 2455,
-  "group": "WebUI",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -493,10 +526,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/16",
   "repo": "themactep/thingino-onvif",
   "number": 16,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -504,10 +538,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2474",
   "repo": "themactep/thingino-firmware",
   "number": 2474,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -515,10 +550,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/17",
   "repo": "themactep/thingino-onvif",
   "number": 17,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -526,10 +562,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2475",
   "repo": "themactep/thingino-firmware",
   "number": 2475,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -537,10 +574,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/18",
   "repo": "themactep/thingino-onvif",
   "number": 18,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
-  "waits": "its rebase onto master 971914b (#16 and #17 merged); then ready for review",
+  "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -548,12 +586,13 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2476",
   "repo": "themactep/thingino-firmware",
   "number": 2476,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [
    "OV3"
   ],
-  "waits": "OV3 merged and the thingino-onvif pin moved past it",
+  "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -561,10 +600,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/19",
   "repo": "themactep/thingino-onvif",
   "number": 19,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -572,10 +612,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2477",
   "repo": "themactep/thingino-firmware",
   "number": 2477,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -583,10 +624,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/20",
   "repo": "themactep/thingino-onvif",
   "number": 20,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -594,10 +636,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2478",
   "repo": "themactep/thingino-firmware",
   "number": 2478,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -605,10 +648,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/21",
   "repo": "themactep/thingino-onvif",
   "number": 21,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -616,10 +660,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2479",
   "repo": "themactep/thingino-firmware",
   "number": 2479,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -627,10 +672,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/22",
   "repo": "themactep/thingino-onvif",
   "number": 22,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -638,10 +684,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2480",
   "repo": "themactep/thingino-firmware",
   "number": 2480,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -649,10 +696,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/23",
   "repo": "themactep/thingino-onvif",
   "number": 23,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -660,10 +708,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2481",
   "repo": "themactep/thingino-firmware",
   "number": 2481,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -671,10 +720,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/24",
   "repo": "themactep/thingino-onvif",
   "number": 24,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -682,10 +732,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2482",
   "repo": "themactep/thingino-firmware",
   "number": 2482,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -693,10 +744,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2483",
   "repo": "themactep/thingino-firmware",
   "number": 2483,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -704,10 +756,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/25",
   "repo": "themactep/thingino-onvif",
   "number": 25,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -715,10 +768,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/26",
   "repo": "themactep/thingino-onvif",
   "number": 26,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -726,10 +780,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/27",
   "repo": "themactep/thingino-onvif",
   "number": 27,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "OV3 merged; a SetRecordingJobMode run on a camera whose card may be written",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -737,13 +792,14 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2489",
   "repo": "themactep/thingino-firmware",
   "number": 2489,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [
    "OV3fw",
    "OV14"
   ],
-  "waits": "OV3fw, OV14 merged and the pin moved past it; a SetRecordingJobMode run on a camera whose card may be written",
+  "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -751,10 +807,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/28",
   "repo": "themactep/thingino-onvif",
   "number": 28,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "b3431c0",
+  "quiet": "",
   "pending": []
  },
  {
@@ -762,10 +819,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/29",
   "repo": "themactep/thingino-onvif",
   "number": 29,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -773,10 +831,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/30",
   "repo": "themactep/thingino-onvif",
   "number": 30,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -784,10 +843,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/31",
   "repo": "themactep/thingino-onvif",
   "number": 31,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -795,10 +855,11 @@
   "url": "https://github.com/themactep/thingino-onvif/pull/32",
   "repo": "themactep/thingino-onvif",
   "number": 32,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [],
   "waits": "OV14 merged; #18 and #27 rebased first (the user's go); a camera run on a card that may be written",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -806,13 +867,14 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2498",
   "repo": "themactep/thingino-firmware",
   "number": 2498,
-  "group": "ONVIF: thingino-onvif fixes (every platform)",
+  "group": "ONVIF",
   "depends": [
    "OV14fw",
    "OV15"
   ],
-  "waits": "OV14fw, OV15 merged and the pin moved past it; the same camera run",
+  "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -820,10 +882,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/3",
   "repo": "gtxaspec/raptor-docs",
   "number": 3,
-  "group": "raptor",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "B2 merged",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -831,10 +894,11 @@
   "url": "https://github.com/gtxaspec/compy/pull/2",
   "repo": "gtxaspec/compy",
   "number": 2,
-  "group": "compy: the RTSP server",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "6aa067f",
+  "quiet": "",
   "pending": []
  },
  {
@@ -842,10 +906,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/146",
   "repo": "gtxaspec/raptor",
   "number": 146,
-  "group": "raptor: the test suite",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "6fbfbec",
+  "quiet": "",
   "pending": []
  },
  {
@@ -853,10 +918,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/147",
   "repo": "gtxaspec/raptor",
   "number": 147,
-  "group": "raptor: the test suite",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "adcbab8",
+  "quiet": "",
   "pending": []
  },
  {
@@ -864,10 +930,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/148",
   "repo": "gtxaspec/raptor",
   "number": 148,
-  "group": "A1 NVR: RTSP input",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -875,10 +942,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/1999",
   "repo": "themactep/thingino-firmware",
   "number": 1999,
-  "group": "WebUI",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -886,10 +954,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2471",
   "repo": "themactep/thingino-firmware",
   "number": 2471,
-  "group": "WebUI",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -897,10 +966,11 @@
   "url": "https://github.com/thingino/ingenic-sdk/pull/14",
   "repo": "thingino/ingenic-sdk",
   "number": 14,
-  "group": "Ingenic SDK",
+  "group": "On-camera detection",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -908,10 +978,11 @@
   "url": "https://github.com/thingino/ingenic-sdk/pull/18",
   "repo": "thingino/ingenic-sdk",
   "number": 18,
-  "group": "Ingenic SDK",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -919,10 +990,11 @@
   "url": "https://github.com/sstepansky/tmi8152-spi-dev/pull/2",
   "repo": "sstepansky/tmi8152-spi-dev",
   "number": 2,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -930,10 +1002,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2500",
   "repo": "themactep/thingino-firmware",
   "number": 2500,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -941,10 +1014,11 @@
   "url": "https://github.com/thingino/thingino-onvif/pull/1",
   "repo": "thingino/thingino-onvif",
   "number": 1,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -952,10 +1026,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2501",
   "repo": "themactep/thingino-firmware",
   "number": 2501,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "themactep/thingino-firmware#2500",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -963,10 +1038,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2502",
   "repo": "themactep/thingino-firmware",
   "number": 2502,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "sstepansky/tmi8152-spi-dev#2, themactep/thingino-firmware#2501",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -974,10 +1050,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/1",
   "repo": "gtxaspec/raptor-docs",
   "number": 1,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "gtxaspec/raptor#138",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -985,10 +1062,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/2",
   "repo": "gtxaspec/raptor-docs",
   "number": 2,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "On-camera detection",
   "depends": [],
   "waits": "gtxaspec/raptor#141",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -996,10 +1074,11 @@
   "url": "https://github.com/themactep/scriba/pull/35",
   "repo": "themactep/scriba",
   "number": 35,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1007,10 +1086,11 @@
   "url": "https://github.com/themactep/scriba/pull/36",
   "repo": "themactep/scriba",
   "number": 36,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1018,10 +1098,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2472",
   "repo": "themactep/thingino-firmware",
   "number": 2472,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1029,10 +1110,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2504",
   "repo": "themactep/thingino-firmware",
   "number": 2504,
-  "group": "WebUI",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1040,10 +1122,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2505",
   "repo": "themactep/thingino-firmware",
   "number": 2505,
-  "group": "WebUI",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1051,10 +1134,11 @@
   "url": "https://github.com/thingino/thingino-motors/pull/6",
   "repo": "thingino/thingino-motors",
   "number": 6,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1062,10 +1146,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2617",
   "repo": "themactep/thingino-firmware",
   "number": 2617,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1073,10 +1158,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2506",
   "repo": "themactep/thingino-firmware",
   "number": 2506,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "thingino/thingino-motors#6, themactep/thingino-firmware#2617, themactep/thingino-firmware#2500",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1084,10 +1170,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2512",
   "repo": "themactep/thingino-firmware",
   "number": 2512,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1095,10 +1182,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2513",
   "repo": "themactep/thingino-firmware",
   "number": 2513,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1106,10 +1194,11 @@
   "url": "https://github.com/sstepansky/tmi8152-spi-dev/pull/3",
   "repo": "sstepansky/tmi8152-spi-dev",
   "number": 3,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1117,10 +1206,11 @@
   "url": "https://github.com/sstepansky/tmi8152-spi-dev/pull/4",
   "repo": "sstepansky/tmi8152-spi-dev",
   "number": 4,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1128,10 +1218,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2511",
   "repo": "themactep/thingino-firmware",
   "number": 2511,
-  "group": "WebUI",
+  "group": "On-camera detection",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1139,10 +1230,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2514",
   "repo": "themactep/thingino-firmware",
   "number": 2514,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1150,10 +1242,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2515",
   "repo": "themactep/thingino-firmware",
   "number": 2515,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1161,10 +1254,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2516",
   "repo": "themactep/thingino-firmware",
   "number": 2516,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1172,10 +1266,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2517",
   "repo": "themactep/thingino-firmware",
   "number": 2517,
-  "group": "PTZ: the TMI8152 motor driver",
+  "group": "PTZ motors",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1183,10 +1278,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2518",
   "repo": "themactep/thingino-firmware",
   "number": 2518,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1194,10 +1290,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2519",
   "repo": "themactep/thingino-firmware",
   "number": 2519,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1205,10 +1302,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2523",
   "repo": "themactep/thingino-firmware",
   "number": 2523,
-  "group": "Also in this round (not SigmaStar)",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1216,10 +1314,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/7",
   "repo": "gtxaspec/raptor-docs",
   "number": 7,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "gtxaspec/raptor-hal#37",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1227,10 +1326,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/8",
   "repo": "gtxaspec/raptor-docs",
   "number": 8,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "gtxaspec/raptor-hal#38",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1238,10 +1338,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/9",
   "repo": "gtxaspec/raptor-docs",
   "number": 9,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "gtxaspec/raptor-hal#39",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1249,10 +1350,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/10",
   "repo": "gtxaspec/raptor-docs",
   "number": 10,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "gtxaspec/raptor-hal#40",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1260,10 +1362,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/11",
   "repo": "gtxaspec/raptor-docs",
   "number": 11,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "gtxaspec/raptor-hal#41",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1271,10 +1374,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2535",
   "repo": "themactep/thingino-firmware",
   "number": 2535,
-  "group": "WebUI",
+  "group": "Recording",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1282,10 +1386,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2616",
   "repo": "themactep/thingino-firmware",
   "number": 2616,
-  "group": "SigmaStar: the kernel",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1293,10 +1398,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2624",
   "repo": "themactep/thingino-firmware",
   "number": 2624,
-  "group": "-",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1304,10 +1410,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/162",
   "repo": "gtxaspec/raptor",
   "number": 162,
-  "group": "-",
+  "group": "Recording",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1315,10 +1422,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/14",
   "repo": "gtxaspec/raptor-docs",
   "number": 14,
-  "group": "-",
+  "group": "Recording",
   "depends": [],
-  "waits": "",
+  "waits": "gtxaspec/raptor#162",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1326,10 +1434,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2633",
   "repo": "themactep/thingino-firmware",
   "number": 2633,
-  "group": "thingino-system: SD cards",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1337,10 +1446,11 @@
   "url": "https://github.com/gtxaspec/atbm-wifi/pull/18",
   "repo": "gtxaspec/atbm-wifi",
   "number": 18,
-  "group": "Wi-Fi: the atbm driver",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1348,10 +1458,11 @@
   "url": "https://github.com/gtxaspec/atbm-wifi/pull/19",
   "repo": "gtxaspec/atbm-wifi",
   "number": 19,
-  "group": "Wi-Fi: the atbm driver",
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1359,10 +1470,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2635",
   "repo": "themactep/thingino-firmware",
   "number": 2635,
-  "group": "WebUI",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1370,10 +1482,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2636",
   "repo": "themactep/thingino-firmware",
   "number": 2636,
-  "group": "WebUI",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "themactep/thingino-firmware#2635",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1381,10 +1494,11 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/45",
   "repo": "gtxaspec/raptor-hal",
   "number": 45,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1392,10 +1506,11 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/46",
   "repo": "gtxaspec/raptor-hal",
   "number": 46,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1403,10 +1518,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/17",
   "repo": "gtxaspec/raptor-docs",
   "number": 17,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "gtxaspec/raptor-hal#45",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1414,10 +1530,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2639",
   "repo": "themactep/thingino-firmware",
   "number": 2639,
-  "group": "WebUI",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "themactep/thingino-firmware#2450, gtxaspec/raptor-hal#45",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1425,10 +1542,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2634",
   "repo": "themactep/thingino-firmware",
   "number": 2634,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1436,10 +1554,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2640",
   "repo": "themactep/thingino-firmware",
   "number": 2640,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "themactep/thingino-firmware#2634",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1447,10 +1566,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/166",
   "repo": "gtxaspec/raptor",
   "number": 166,
-  "group": "raptor: stream sizes",
+  "group": "WebUI: image, stream and access pages",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1458,10 +1578,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/165",
   "repo": "gtxaspec/raptor",
   "number": 165,
-  "group": "rmr: a full card",
+  "group": "Recording",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1469,10 +1590,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/16",
   "repo": "gtxaspec/raptor-docs",
   "number": 16,
-  "group": "rmr: a full card",
+  "group": "Recording",
   "depends": [],
   "waits": "gtxaspec/raptor#165",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1480,10 +1602,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/168",
   "repo": "gtxaspec/raptor",
   "number": 168,
-  "group": "rmr: a full card",
+  "group": "Recording",
   "depends": [],
   "waits": "gtxaspec/raptor#165",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1491,10 +1614,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/18",
   "repo": "gtxaspec/raptor-docs",
   "number": 18,
-  "group": "rmr: a full card",
+  "group": "Recording",
   "depends": [],
   "waits": "gtxaspec/raptor#168",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1502,10 +1626,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2682",
   "repo": "themactep/thingino-firmware",
   "number": 2682,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "themactep/thingino-firmware#2640",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1513,10 +1638,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2683",
   "repo": "themactep/thingino-firmware",
   "number": 2683,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "themactep/thingino-firmware#2682",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1524,10 +1650,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2686",
   "repo": "themactep/thingino-firmware",
   "number": 2686,
-  "group": "WebUI",
+  "group": "Recording",
   "depends": [],
   "waits": "themactep/thingino-firmware#2535, gtxaspec/raptor#168",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1535,10 +1662,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2689",
   "repo": "themactep/thingino-firmware",
   "number": 2689,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1546,10 +1674,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2690",
   "repo": "themactep/thingino-firmware",
   "number": 2690,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
   "depends": [],
   "waits": "themactep/thingino-firmware#2682",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1557,10 +1686,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2691",
   "repo": "themactep/thingino-firmware",
   "number": 2691,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: camera profiles",
   "depends": [],
   "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2445",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1568,10 +1698,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2692",
   "repo": "themactep/thingino-firmware",
   "number": 2692,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: camera profiles",
   "depends": [],
   "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2445, gtxaspec/raptor-hal#40",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1579,10 +1710,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2693",
   "repo": "themactep/thingino-firmware",
   "number": 2693,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: camera profiles",
   "depends": [],
-  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2636",
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2636, themactep/thingino-firmware#2445, gtxaspec/raptor-hal#41",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1590,10 +1722,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2695",
   "repo": "themactep/thingino-firmware",
   "number": 2695,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: camera profiles",
   "depends": [],
   "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2636",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1601,10 +1734,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2697",
   "repo": "themactep/thingino-firmware",
   "number": 2697,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: camera profiles",
   "depends": [],
   "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2636, themactep/thingino-firmware#2443",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1612,10 +1746,11 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2698",
   "repo": "themactep/thingino-firmware",
   "number": 2698,
-  "group": "thingino-firmware: platform",
+  "group": "SigmaStar: camera profiles",
   "depends": [],
-  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2445, themactep/thingino-firmware#2636, themactep/thingino-firmware#2444",
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2445, themactep/thingino-firmware#2636, themactep/thingino-firmware#2444, themactep/thingino-firmware#2443, gtxaspec/raptor-hal#41",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1623,10 +1758,11 @@
   "url": "https://github.com/gtxaspec/raptor/pull/169",
   "repo": "gtxaspec/raptor",
   "number": 169,
-  "group": "Detection",
+  "group": "On-camera detection",
   "depends": [],
   "waits": "gtxaspec/raptor#128, gtxaspec/raptor#129, gtxaspec/raptor-hal#25, gtxaspec/raptor-hal#43",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1634,10 +1770,11 @@
   "url": "https://github.com/gtxaspec/raptor-docs/pull/19",
   "repo": "gtxaspec/raptor-docs",
   "number": 19,
-  "group": "Detection",
+  "group": "On-camera detection",
   "depends": [],
   "waits": "gtxaspec/raptor-hal#43, gtxaspec/raptor#169",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1645,10 +1782,11 @@
   "url": "https://github.com/gtxaspec/raptor-hal/pull/47",
   "repo": "gtxaspec/raptor-hal",
   "number": 47,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1656,10 +1794,83 @@
   "url": "https://github.com/gtxaspec/raptor/pull/170",
   "repo": "gtxaspec/raptor",
   "number": 170,
-  "group": "raptor-hal: the Infinity6C backend",
+  "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "rmr-sidx",
+  "url": "https://github.com/gtxaspec/raptor/pull/157",
+  "repo": "gtxaspec/raptor",
+  "number": 157,
+  "group": "Recording",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "rmr-catalog",
+  "url": "https://github.com/gtxaspec/raptor/pull/164",
+  "repo": "gtxaspec/raptor",
+  "number": 164,
+  "group": "Recording",
+  "depends": [],
+  "waits": "gtxaspec/raptor#157, gtxaspec/raptor#162",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "docs-rmr-catalog",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/15",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 15,
+  "group": "Recording",
+  "depends": [],
+  "waits": "gtxaspec/raptor#164",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-recording-files",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2575",
+  "repo": "themactep/thingino-firmware",
+  "number": 2575,
+  "group": "Recording",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2535",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "i6c-ipu-backend",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/43",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 43,
+  "group": "On-camera detection",
+  "depends": [],
+  "waits": "gtxaspec's answer on NV12 input",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-ivs-no-msa",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2623",
+  "repo": "themactep/thingino-firmware",
+  "number": 2623,
+  "group": "On-camera detection",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1671,6 +1882,7 @@
   "depends": [],
   "waits": "",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1684,6 +1896,7 @@
   ],
   "waits": "#2520 merged",
   "landed": "",
+  "quiet": "",
   "pending": []
  },
  {
@@ -1698,6 +1911,7 @@
   ],
   "waits": "themactep's review",
   "landed": "",
+  "quiet": "",
   "pending": []
  }
 ]
