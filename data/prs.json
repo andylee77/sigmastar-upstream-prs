@@ -428,7 +428,7 @@
    "C1",
    "A4"
   ],
-  "waits": "Q4, C1 and A4 merged",
+  "waits": "themactep/thingino-firmware#2441, gtxaspec/raptor#128, gtxaspec/raptor#129, gtxaspec/raptor#169, gtxaspec/raptor-hal#25, gtxaspec/raptor-hal#43",
   "landed": "",
   "pending": []
  },
@@ -1604,6 +1604,28 @@
   "group": "thingino-firmware: platform",
   "depends": [],
   "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2445, themactep/thingino-firmware#2636, themactep/thingino-firmware#2444",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-i6c-rai",
+  "url": "https://github.com/gtxaspec/raptor/pull/169",
+  "repo": "gtxaspec/raptor",
+  "number": 169,
+  "group": "Detection",
+  "depends": [],
+  "waits": "gtxaspec/raptor#128, gtxaspec/raptor#129, gtxaspec/raptor-hal#25, gtxaspec/raptor-hal#43",
+  "landed": "",
+  "pending": []
+ },
+ {
+  "id": "docs-i6c-nn",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/19",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 19,
+  "group": "Detection",
+  "depends": [],
+  "waits": "gtxaspec/raptor-hal#43, gtxaspec/raptor#169",
   "landed": "",
   "pending": []
  },
