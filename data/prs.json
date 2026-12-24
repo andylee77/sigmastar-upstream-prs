@@ -1946,6 +1946,54 @@
   "pending": []
  },
  {
+  "id": "preview-video-first",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2704",
+  "repo": "themactep/thingino-firmware",
+  "number": 2704,
+  "group": "WebUI: image, stream and access pages",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "webui-heartbeat-daemon",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2705",
+  "repo": "themactep/thingino-firmware",
+  "number": 2705,
+  "group": "WebUI: image, stream and access pages",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "webui-agent-requests",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2706",
+  "repo": "themactep/thingino-firmware",
+  "number": 2706,
+  "group": "WebUI: image, stream and access pages",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-agent-helpers",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2707",
+  "repo": "themactep/thingino-firmware",
+  "number": 2707,
+  "group": "WebUI: image, stream and access pages",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
