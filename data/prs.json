@@ -1934,6 +1934,18 @@
   "pending": []
  },
  {
+  "id": "rwd-dtls-retransmit",
+  "url": "https://github.com/gtxaspec/raptor/pull/176",
+  "repo": "gtxaspec/raptor",
+  "number": 176,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
