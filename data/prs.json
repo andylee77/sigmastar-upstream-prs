@@ -1994,6 +1994,18 @@
   "pending": []
  },
  {
+  "id": "i6c-cascade-width",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/48",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 48,
+  "group": "SigmaStar: the raptor-hal backend",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
