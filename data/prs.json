@@ -2006,6 +2006,18 @@
   "pending": []
  },
  {
+  "id": "docs-i6c-cascade",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/21",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 21,
+  "group": "SigmaStar: the raptor-hal backend",
+  "depends": [],
+  "waits": "gtxaspec/raptor-hal#48",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
