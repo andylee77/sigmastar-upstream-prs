@@ -1946,6 +1946,18 @@
   "pending": []
  },
  {
+  "id": "raptor-privacy-cover-osd-off",
+  "url": "https://github.com/gtxaspec/raptor/pull/177",
+  "repo": "gtxaspec/raptor",
+  "number": 177,
+  "group": "SigmaStar: the raptor-hal backend",
+  "depends": [],
+  "waits": "gtxaspec/raptor#170",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "preview-video-first",
   "url": "https://github.com/themactep/thingino-firmware/pull/2704",
   "repo": "themactep/thingino-firmware",
