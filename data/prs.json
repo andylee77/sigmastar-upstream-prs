@@ -2066,6 +2066,18 @@
   "pending": []
  },
  {
+  "id": "sysupgrade-streamer-first",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2719",
+  "repo": "themactep/thingino-firmware",
+  "number": 2719,
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
