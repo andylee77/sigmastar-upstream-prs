@@ -2054,6 +2054,18 @@
   "pending": []
  },
  {
+  "id": "webui-state",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2718",
+  "repo": "themactep/thingino-firmware",
+  "number": 2718,
+  "group": "WebUI: image, stream and access pages",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
