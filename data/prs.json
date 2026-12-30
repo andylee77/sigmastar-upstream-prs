@@ -2222,6 +2222,18 @@
   "pending": []
  },
  {
+  "id": "raptor-ipc-osd-create",
+  "url": "https://github.com/gtxaspec/raptor-ipc/pull/6",
+  "repo": "gtxaspec/raptor-ipc",
+  "number": 6,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
