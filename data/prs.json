@@ -1754,6 +1754,18 @@
   "pending": []
  },
  {
+  "id": "profile-mc800s5",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2725",
+  "repo": "themactep/thingino-firmware",
+  "number": 2725,
+  "group": "SigmaStar: camera profiles",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2635, themactep/thingino-firmware#2443, themactep/thingino-firmware#2444, themactep/thingino-firmware#2445, gtxaspec/raptor-hal#41",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "raptor-i6c-rai",
   "url": "https://github.com/gtxaspec/raptor/pull/169",
   "repo": "gtxaspec/raptor",
@@ -1833,18 +1845,6 @@
   "group": "Recording",
   "depends": [],
   "waits": "gtxaspec/raptor#164",
-  "landed": "",
-  "quiet": "",
-  "pending": []
- },
- {
-  "id": "raptor-recording-files",
-  "url": "https://github.com/themactep/thingino-firmware/pull/2575",
-  "repo": "themactep/thingino-firmware",
-  "number": 2575,
-  "group": "Recording",
-  "depends": [],
-  "waits": "themactep/thingino-firmware#2535",
   "landed": "",
   "quiet": "",
   "pending": []
@@ -2085,6 +2085,18 @@
   "group": "SigmaStar: the raptor-hal backend",
   "depends": [],
   "waits": "gtxaspec/raptor-hal#41",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "raptor-playback-page",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2726",
+  "repo": "themactep/thingino-firmware",
+  "number": 2726,
+  "group": "Recording",
+  "depends": [],
+  "waits": "gtxaspec/raptor#157, gtxaspec/raptor#164",
   "landed": "",
   "quiet": "",
   "pending": []
