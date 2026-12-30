@@ -2150,6 +2150,30 @@
   "pending": []
  },
  {
+  "id": "rod-detect-overlay",
+  "url": "https://github.com/gtxaspec/raptor/pull/181",
+  "repo": "gtxaspec/raptor",
+  "number": 181,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "docs-rod-detect-overlay",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/24",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 24,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "gtxaspec/raptor#181",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
