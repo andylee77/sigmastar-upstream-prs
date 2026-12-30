@@ -1712,7 +1712,7 @@
   "number": 2693,
   "group": "SigmaStar: camera profiles",
   "depends": [],
-  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2636, themactep/thingino-firmware#2445, gtxaspec/raptor-hal#41",
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2445, gtxaspec/raptor-hal#41, themactep/thingino-firmware#2635, gtxaspec/raptor-hal#51, gtxaspec/raptor#180",
   "landed": "",
   "quiet": "",
   "pending": []
@@ -1724,7 +1724,7 @@
   "number": 2695,
   "group": "SigmaStar: camera profiles",
   "depends": [],
-  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2636",
+  "waits": "themactep/thingino-firmware#2689, themactep/thingino-firmware#2683, themactep/thingino-firmware#2690, themactep/thingino-firmware#2441, themactep/thingino-firmware#2635, gtxaspec/raptor-hal#41, gtxaspec/raptor-hal#51, gtxaspec/raptor#180",
   "landed": "",
   "quiet": "",
   "pending": []
@@ -2107,6 +2107,18 @@
   "repo": "themactep/thingino-firmware",
   "number": 2727,
   "group": "WebUI: image, stream and access pages",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "rhd-mjpeg-memory",
+  "url": "https://github.com/gtxaspec/raptor/pull/180",
+  "repo": "gtxaspec/raptor",
+  "number": 180,
+  "group": "Other fixes",
   "depends": [],
   "waits": "",
   "landed": "",
