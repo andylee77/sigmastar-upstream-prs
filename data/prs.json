@@ -2246,6 +2246,18 @@
   "pending": []
  },
  {
+  "id": "mdnsd-clock-jump",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2734",
+  "repo": "themactep/thingino-firmware",
+  "number": 2734,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
