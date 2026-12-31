@@ -2450,6 +2450,18 @@
   "pending": []
  },
  {
+  "id": "rvd-privacy-cover-opaque",
+  "url": "https://github.com/gtxaspec/raptor/pull/197",
+  "repo": "gtxaspec/raptor",
+  "number": 197,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
