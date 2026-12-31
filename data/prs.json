@@ -2330,6 +2330,42 @@
   "pending": []
  },
  {
+  "id": "motion-speaker",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2737",
+  "repo": "themactep/thingino-firmware",
+  "number": 2737,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2622",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "hal-t32-live-bitrate",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/52",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 52,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "audio-ring-readers",
+  "url": "https://github.com/gtxaspec/raptor/pull/192",
+  "repo": "gtxaspec/raptor",
+  "number": 192,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "gtxaspec/raptor#173",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
@@ -2366,18 +2402,6 @@
    "cleanroom-headers"
   ],
   "waits": "themactep's review",
-  "landed": "",
-  "quiet": "",
-  "pending": []
- },
- {
-  "id": "audio-ring-readers",
-  "url": "https://github.com/gtxaspec/raptor/pull/192",
-  "repo": "gtxaspec/raptor",
-  "number": 192,
-  "group": "Other fixes",
-  "depends": [],
-  "waits": "gtxaspec/raptor#173",
   "landed": "",
   "quiet": "",
   "pending": []
