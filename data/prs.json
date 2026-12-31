@@ -2369,5 +2369,17 @@
   "landed": "",
   "quiet": "",
   "pending": []
+ },
+ {
+  "id": "audio-ring-readers",
+  "url": "https://github.com/gtxaspec/raptor/pull/192",
+  "repo": "gtxaspec/raptor",
+  "number": 192,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "gtxaspec/raptor#173",
+  "landed": "",
+  "quiet": "",
+  "pending": []
  }
 ]
