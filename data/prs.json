@@ -2366,6 +2366,18 @@
   "pending": []
  },
  {
+  "id": "send2-capture",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2739",
+  "repo": "themactep/thingino-firmware",
+  "number": 2739,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
