@@ -44,6 +44,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HERE, "../../.."))
@@ -65,6 +66,8 @@ WORDS = {"local": {"title": "Upstream PRs", "need": "need us", "act": "Act now",
 W = WORDS["local"]
 SHORT = {"gtxaspec/raptor-hal": "raptor-hal", "gtxaspec/raptor": "raptor",
          "themactep/thingino-firmware": "thingino-firmware", "themactep/thingino-onvif": "thingino-onvif"}
+
+BATCH = 40  # pull requests asked for in one query
 
 FRAG = """fragment F on PullRequest {
   number title url state isDraft merged mergedAt closedAt createdAt updatedAt mergeable reviewDecision
@@ -131,6 +134,35 @@ def export(prs, path):
         f.write("\n")
 
 
+def ask(parts):
+    """The answers to these query parts. One query for every PR runs into GitHub's
+    resource limit, which blanks fields at random (rc 1, the rest of the data beside
+    it), so they go in batches; a batch it still cuts short is asked again in halves."""
+    q = "query {\n" + "\n".join(parts) + "\n}\n" + (FRAG if any("...F" in x for x in parts) else "")
+    why = ""
+    for wait in (0, 3, 10):
+        time.sleep(wait)
+        try:
+            r = subprocess.run(["gh", "api", "graphql", "-f", f"query={q}"], capture_output=True, text=True, timeout=60)
+        except subprocess.TimeoutExpired:
+            why = "no answer in 60 s"
+            continue
+        try:
+            d = json.loads(r.stdout)
+        except ValueError:
+            why = (r.stderr.strip() or r.stdout.strip() or "an empty answer")[:400]
+            continue
+        # A PR that is gone or private stays empty, as "not read"; anything else is a cut answer.
+        bad = [e for e in d.get("errors") or [] if e.get("type") not in ("NOT_FOUND", "FORBIDDEN")]
+        if d.get("data") and not bad:
+            return d["data"]
+        why = (bad[0].get("message") if bad else d.get("message") or "no data")[:400]
+        if len(parts) > 1 and any(e.get("type") == "RESOURCE_LIMITS_EXCEEDED" for e in bad):
+            h = len(parts) // 2
+            return {**ask(parts[:h]), **ask(parts[h:])}
+    sys.exit(f"gh api graphql failed: {why}")
+
+
 def fetch(prs):
     parts = []
     for k, p in enumerate(prs):
@@ -141,11 +173,9 @@ def fetch(prs):
     for k, x in enumerate(others):
         parts.append(f'x{k}: resource(url: "https://github.com/{x.replace("#", "/pull/")}") {{ ... on PullRequest '
                      '{ title url state isDraft merged reviewDecision author { login } } }')
-    q = "query {\n" + "\n".join(parts) + "\n}\n" + FRAG
-    r = subprocess.run(["gh", "api", "graphql", "-f", f"query={q}"], capture_output=True, text=True, timeout=60)
-    if r.returncode != 0 and not r.stdout.strip():
-        sys.exit(f"gh api graphql failed: {r.stderr.strip()[:400]}")
-    data = json.loads(r.stdout).get("data") or {}
+    data = {}
+    for i in range(0, len(parts), BATCH):
+        data.update(ask(parts[i:i + BATCH]))
     for k, p in enumerate(prs):
         p["gh"] = data.get(f"p{k}") or {}
     return {x: data.get(f"x{k}") or {} for k, x in enumerate(others)}
