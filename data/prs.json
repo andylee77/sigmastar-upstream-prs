@@ -2510,6 +2510,18 @@
   "pending": []
  },
  {
+  "id": "privacy-cover-solid",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2742",
+  "repo": "themactep/thingino-firmware",
+  "number": 2742,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
