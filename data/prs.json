@@ -2462,6 +2462,54 @@
   "pending": []
  },
  {
+  "id": "rod-receipt-bg",
+  "url": "https://github.com/gtxaspec/raptor/pull/198",
+  "repo": "gtxaspec/raptor",
+  "number": 198,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "uvision-installer",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2722",
+  "repo": "themactep/thingino-firmware",
+  "number": 2722,
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
+  "depends": [],
+  "waits": "themactep/thingino-firmware#2691, themactep/thingino-firmware#2693, themactep/thingino-firmware#2698, themactep/thingino-firmware#2695, themactep/thingino-firmware#2697, themactep/thingino-firmware#2683, themactep/thingino-firmware#2682, themactep/thingino-firmware#2689, themactep/thingino-firmware#2719",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "uvision-oem-backup",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2724",
+  "repo": "themactep/thingino-firmware",
+  "number": 2724,
+  "group": "SigmaStar: build, U-Boot and sysupgrade",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "docs-rcd-rtsp",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/20",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 20,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "gtxaspec/raptor#148",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
