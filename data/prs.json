@@ -2402,6 +2402,54 @@
   "pending": []
  },
  {
+  "id": "hal-t32-osd-alpha",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/54",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 54,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "gtxaspec/raptor#170",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "rvd-avg-bitrate",
+  "url": "https://github.com/gtxaspec/raptor/pull/195",
+  "repo": "gtxaspec/raptor",
+  "number": 195,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "docs-rvd-avg-bitrate",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/32",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 32,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "gtxaspec/raptor#195",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "rod-element-input-fd",
+  "url": "https://github.com/gtxaspec/raptor/pull/196",
+  "repo": "gtxaspec/raptor",
+  "number": 196,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
