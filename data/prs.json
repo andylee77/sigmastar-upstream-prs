@@ -2258,6 +2258,42 @@
   "pending": []
  },
  {
+  "id": "rsd-resume",
+  "url": "https://github.com/gtxaspec/raptor/pull/188",
+  "repo": "gtxaspec/raptor",
+  "number": 188,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "s31-test-namespace",
+  "url": "https://github.com/gtxaspec/raptor/pull/189",
+  "repo": "gtxaspec/raptor",
+  "number": 189,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "docs-rsd-resume",
+  "url": "https://github.com/gtxaspec/raptor-docs/pull/28",
+  "repo": "gtxaspec/raptor-docs",
+  "number": 28,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "gtxaspec/raptor#188",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
