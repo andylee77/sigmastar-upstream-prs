@@ -65,7 +65,9 @@ WORDS = {"local": {"title": "Upstream PRs", "need": "need us", "act": "Act now",
                     "none": "Nothing waits on the author: no replies waiting, CI green or not run, no conflicts."}}
 W = WORDS["local"]
 SHORT = {"gtxaspec/raptor-hal": "raptor-hal", "gtxaspec/raptor": "raptor",
-         "themactep/thingino-firmware": "thingino-firmware", "themactep/thingino-onvif": "thingino-onvif"}
+         "thingino/firmware": "thingino-firmware", "themactep/thingino-onvif": "thingino-onvif"}
+# a repository that moved: the send folders keep the links as sent, and GitHub's GraphQL finds no pull request by an old one
+MOVED = {"themactep/thingino-firmware": "thingino/firmware"}
 
 BATCH = 40  # pull requests asked for in one query
 
@@ -89,10 +91,17 @@ def tsv(path):
         return list(csv.DictReader(f, delimiter="\t"))
 
 
+def moved(s):
+    """s with the links and references of a repository that moved under its name of today."""
+    for old, new in MOVED.items():
+        s = s.replace(old + "/pull/", new + "/pull/").replace(old + "#", new + "#")
+    return s
+
+
 def load_sends():
     prs = []
-    landed = {r["pr"]: r["commit"] for r in tsv(LANDED)}
-    quiet = {r["pr"]: r["until"] for r in tsv(NOREPLY)}
+    landed = {moved(r["pr"]): r["commit"] for r in tsv(LANDED)}
+    quiet = {moved(r["pr"]): r["until"] for r in tsv(NOREPLY)}
     for st in sorted(glob.glob(os.path.join(SENDS, "*/send-state.tsv"))):
         d = os.path.dirname(st)
         man = {r["id"]: r for r in tsv(os.path.join(d, "manifest.tsv"))}
@@ -105,7 +114,7 @@ def load_sends():
                 p = line.rstrip("\n").split("\t")
                 if len(p) < 2 or not p[1].startswith("https://github.com/"):
                     continue
-                i, url = p[0], p[1]
+                i, url = p[0], moved(p[1])
                 m = man.get(i, {})
                 b = board.get(i, {})
                 dep = m.get("depends", "-")
@@ -115,7 +124,7 @@ def load_sends():
                             "number": int(url.rsplit("/", 1)[1]),
                             "group": b.get("group", "-"),
                             "depends": [] if dep in ("-", "") else dep.split(","),
-                            "waits": "" if waits in ("-", "") else re.sub(r"\{PR:([^}]+)\}", r"\1", waits),
+                            "waits": "" if waits in ("-", "") else moved(re.sub(r"\{PR:([^}]+)\}", r"\1", waits)),
                             "pending": pend.get(i, []),
                             "quiet": quiet.get(url.split("github.com/")[1].replace("/pull/", "#"), ""),
                             "landed": landed.get(url.split("github.com/")[1].replace("/pull/", "#"), "")})
