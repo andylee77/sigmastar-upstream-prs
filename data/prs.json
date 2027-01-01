@@ -2654,6 +2654,18 @@
   "pending": []
  },
  {
+  "id": "rvd-free-removed-region",
+  "url": "https://github.com/gtxaspec/raptor/pull/206",
+  "repo": "gtxaspec/raptor",
+  "number": 206,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
