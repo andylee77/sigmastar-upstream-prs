@@ -12,9 +12,13 @@ maintainer landed as commits of his own and then closed (gtxaspec's way for
 raptor): such a PR shows as landed, with its commit, and counts as merged for
 the counts and for what depends on it. no-reply.tsv beside it (pr, until, why)
 names a comment that asks nothing of us: nothing said up to that day counts as
-unanswered. What a PR waits on is its manifest depends plus every PR named in
-board.tsv's waits_on (one that names no PR is shown as it is); a merged one drops off the page by itself, and a PR of
-someone else's named there is read from GitHub too. "Merge first" is worked out
+unanswered. A PR of a documentation repository (DOC_REPOS) is in the section
+"Documentation" whatever its board.tsv says, and that section has a table for
+each repository; a documentation PR of another repository gets there with that
+group in board.tsv. What a PR waits on is its manifest depends plus every PR
+named in board.tsv's waits_on (one that names no PR is shown as it is); a
+merged one drops off the page by itself, and a PR of someone else's named there
+is read from GitHub too. "Merge first" is worked out
 from the same: the open PRs that wait on nothing, by how many open PRs wait on them.
 One read-only GraphQL query per run reads each PR's state, draft, mergeability, CI,
 reviews and comments.
@@ -69,6 +73,9 @@ SHORT = {"gtxaspec/raptor-hal": "raptor-hal", "gtxaspec/raptor": "raptor",
 # a repository that moved: the send folders keep the links as sent, and GitHub's GraphQL finds no pull request by an old one
 MOVED = {"themactep/thingino-firmware": "thingino/firmware"}
 
+DOCS = "Documentation"
+DOC_REPOS = {"gtxaspec/raptor-docs"}
+
 BATCH = 40  # pull requests asked for in one query
 
 FRAG = """fragment F on PullRequest {
@@ -119,10 +126,11 @@ def load_sends():
                 b = board.get(i, {})
                 dep = m.get("depends", "-")
                 waits = b.get("waits_on", "-")
+                repo = url.split("github.com/")[1].rsplit("/pull/", 1)[0]
                 prs.append({"id": i, "url": url, "send": os.path.basename(d),
-                            "repo": url.split("github.com/")[1].rsplit("/pull/", 1)[0],
+                            "repo": repo,
                             "number": int(url.rsplit("/", 1)[1]),
-                            "group": b.get("group", "-"),
+                            "group": DOCS if repo in DOC_REPOS else b.get("group", "-"),
                             "depends": [] if dep in ("-", "") else dep.split(","),
                             "waits": "" if waits in ("-", "") else moved(re.sub(r"\{PR:([^}]+)\}", r"\1", waits)),
                             "pending": pend.get(i, []),
@@ -355,7 +363,7 @@ details{margin:6px 0 0}summary{cursor:pointer;color:var(--mute);font-size:12px}d
 # The sections, in reading order; a group not named here follows them.
 ORDER = ["SigmaStar: build, U-Boot and sysupgrade", "SigmaStar: camera profiles", "SigmaStar: the raptor-hal backend",
          "SigmaStar: PTZ lens boards", "On-camera detection", "Recording", "WebUI: image, stream and access pages",
-         "ONVIF", "PTZ motors", "Other fixes"]
+         "ONVIF", "PTZ motors", "Other fixes", DOCS]
 
 
 def cols(*w):
@@ -406,6 +414,38 @@ def merge_first(prs, info, after):
     return h + ["</table></div>"]
 
 
+def table(live, done, info, public):
+    """The open PRs as a table, the finished ones folded into one line below it."""
+    h = []
+    live = sorted(live, key=lambda p: (bool(p["on"] or p["note"]), p["state"] != "ready", p["repo"], p["number"]))
+    if live:
+        h.append(f"<div class=tw><table>{cols(15, 32, 8, 8, 10, 14, 13)}<tr><th>PR</th><th>Title</th><th>State</th><th>CI</th>"
+                 f"<th>Reviews</th><th>Waits on</th><th>{W['lastcol']}</th></tr>")
+        for p in live:
+            lt = p["last_them"]
+            last = (f"<a href='{esc(lt[3])}'>{esc(lt[1])}</a> <span class='mute small'>{esc(lt[2])}, {esc(lt[0][:10])}</span>"
+                    if lt else "<span class=mute>&mdash;</span>")
+            waits = " ".join(pill(x, info, p["repo"]) for x in p["on"])
+            waits += f"<div class=small>{esc(p['note'])}</div>" if p["note"] else ""
+            waits += "".join(f"<div class=small>{W['postcol'].lower()}: {esc(r['what'])}</div>"
+                             for r in p["pending"] if r["state"] != "posted")
+            h.append(f"<tr class='{'flag' if p['act'] else ''}'><td class=num><a href='{esc(p['url'])}'>{breakable(ref(p))}</a>"
+                     + ("" if public else f"<div class='small mute'>{esc(p['id'])}</div>")
+                     + f"</td><td>{esc(p['title'])}</td><td><span class='pill s-{esc(p['state'])}'>{esc(p['state'])}</span></td>"
+                     f"<td><a class='c-{esc(p['ci'])}' href='{esc(p['url'])}/checks'>{esc(p['ci_text'])}</a></td>"
+                     f"<td>{review(p)}</td><td>{waits or '<span class=mute>&mdash;</span>'}</td><td>{last}</td></tr>")
+        h.append("</table></div>")
+    if done:
+        h.append(f"<details><summary>{len(done)} finished</summary><ul>")
+        for p in done:
+            state = (f"<a href='https://github.com/{esc(p['repo'])}/commit/{esc(p['landed'])}'>landed as {esc(p['landed'][:7])}</a>"
+                     if p["state"] == "landed" else esc(p["state"]))
+            h.append(f"<li><a href='{esc(p['url'])}'>{esc(short(ref(p)))}</a> {esc(p['title'])} "
+                     f"<span class=mute>({state})</span></li>")
+        h.append("</ul></details>")
+    return h
+
+
 def render(prs, when, graphs, public=False):
     info, after = graphs
     cnt = {s: sum(1 for p in prs if p["state"] == s) for s in ("ready", "draft", "merged", "closed")}
@@ -444,32 +484,14 @@ def render(prs, when, graphs, public=False):
         if not live:
             done_groups.append(grp)
             continue
-        live.sort(key=lambda p: (bool(p["on"] or p["note"]), p["state"] != "ready", p["repo"], p["number"]))
-        h.append(f"<h2>{esc(grp if grp != '-' else 'Not grouped yet')} <span class='mute small'>{len(live)} open</span></h2>"
-                 f"<div class=tw><table>{cols(15, 32, 8, 8, 10, 14, 13)}<tr><th>PR</th><th>Title</th><th>State</th><th>CI</th>"
-                 f"<th>Reviews</th><th>Waits on</th><th>{W['lastcol']}</th></tr>")
-        for p in live:
-            lt = p["last_them"]
-            last = (f"<a href='{esc(lt[3])}'>{esc(lt[1])}</a> <span class='mute small'>{esc(lt[2])}, {esc(lt[0][:10])}</span>"
-                    if lt else "<span class=mute>&mdash;</span>")
-            waits = " ".join(pill(x, info, p["repo"]) for x in p["on"])
-            waits += f"<div class=small>{esc(p['note'])}</div>" if p["note"] else ""
-            waits += "".join(f"<div class=small>{W['postcol'].lower()}: {esc(r['what'])}</div>"
-                             for r in p["pending"] if r["state"] != "posted")
-            h.append(f"<tr class='{'flag' if p['act'] else ''}'><td class=num><a href='{esc(p['url'])}'>{breakable(ref(p))}</a>"
-                     + ("" if public else f"<div class='small mute'>{esc(p['id'])}</div>")
-                     + f"</td><td>{esc(p['title'])}</td><td><span class='pill s-{esc(p['state'])}'>{esc(p['state'])}</span></td>"
-                     f"<td><a class='c-{esc(p['ci'])}' href='{esc(p['url'])}/checks'>{esc(p['ci_text'])}</a></td>"
-                     f"<td>{review(p)}</td><td>{waits or '<span class=mute>&mdash;</span>'}</td><td>{last}</td></tr>")
-        h.append("</table></div>")
-        if done:
-            h.append(f"<details><summary>{len(done)} finished</summary><ul>")
-            for p in done:
-                state = (f"<a href='https://github.com/{esc(p['repo'])}/commit/{esc(p['landed'])}'>landed as {esc(p['landed'][:7])}</a>"
-                         if p["state"] == "landed" else esc(p["state"]))
-                h.append(f"<li><a href='{esc(p['url'])}'>{esc(short(ref(p)))}</a> {esc(p['title'])} "
-                         f"<span class=mute>({state})</span></li>")
-            h.append("</ul></details>")
+        h.append(f"<h2>{esc(grp if grp != '-' else 'Not grouped yet')} <span class='mute small'>{len(live)} open</span></h2>")
+        if grp != DOCS:
+            h += table(live, done, info, public)
+            continue
+        for repo in sorted({p["repo"] for p in rows}):
+            mine = [p for p in live if p["repo"] == repo]
+            h.append(f"<h3>{esc(SHORT.get(repo, repo.split('/')[1]))} ({len(mine)})</h3>")
+            h += table(mine, [p for p in done if p["repo"] == repo], info, public)
     if done_groups:
         h.append(f"<h2>Complete</h2><p class='mute small'>Nothing open: {esc('; '.join(done_groups))}.</p>")
     if public:
