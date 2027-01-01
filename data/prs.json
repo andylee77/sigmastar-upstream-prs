@@ -2546,6 +2546,18 @@
   "pending": []
  },
  {
+  "id": "i6c-main-fps",
+  "url": "https://github.com/gtxaspec/raptor-hal/pull/55",
+  "repo": "gtxaspec/raptor-hal",
+  "number": 55,
+  "group": "SigmaStar: the raptor-hal backend",
+  "depends": [],
+  "waits": "gtxaspec/raptor-hal#41, gtxaspec/raptor-hal#49",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
