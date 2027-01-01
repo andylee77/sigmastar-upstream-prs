@@ -2234,6 +2234,18 @@
   "pending": []
  },
  {
+  "id": "raptor-ipc-ring-stale",
+  "url": "https://github.com/gtxaspec/raptor-ipc/pull/7",
+  "repo": "gtxaspec/raptor-ipc",
+  "number": 7,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "rhd-audio-ring-recreated",
   "url": "https://github.com/gtxaspec/raptor/pull/187",
   "repo": "gtxaspec/raptor",
@@ -2250,6 +2262,18 @@
   "url": "https://github.com/themactep/thingino-firmware/pull/2734",
   "repo": "themactep/thingino-firmware",
   "number": 2734,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "ntpd-single-start",
+  "url": "https://github.com/themactep/thingino-firmware/pull/2749",
+  "repo": "themactep/thingino-firmware",
+  "number": 2749,
   "group": "Other fixes",
   "depends": [],
   "waits": "",
@@ -2577,6 +2601,30 @@
   "group": "Other fixes",
   "depends": [],
   "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "rwd-idle-close-lock",
+  "url": "https://github.com/gtxaspec/raptor/pull/203",
+  "repo": "gtxaspec/raptor",
+  "number": 203,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "gtxaspec/raptor#200",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "video-ring-recreated",
+  "url": "https://github.com/gtxaspec/raptor/pull/204",
+  "repo": "gtxaspec/raptor",
+  "number": 204,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "gtxaspec/raptor#203",
   "landed": "",
   "quiet": "",
   "pending": []
