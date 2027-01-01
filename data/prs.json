@@ -2558,6 +2558,18 @@
   "pending": []
  },
  {
+  "id": "t41-ipu-wait",
+  "url": "https://github.com/gtxaspec/thingino-linux/pull/20",
+  "repo": "gtxaspec/thingino-linux",
+  "number": 20,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/themactep/thingino-firmware/pull/2520",
   "repo": "themactep/thingino-firmware",
