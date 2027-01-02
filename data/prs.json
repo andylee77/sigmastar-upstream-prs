@@ -2822,6 +2822,30 @@
   "pending": []
  },
  {
+  "id": "rvd-refuse-bad-rc",
+  "url": "https://github.com/gtxaspec/raptor/pull/214",
+  "repo": "gtxaspec/raptor",
+  "number": 214,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
+  "id": "rvd-setres-refusal-extras",
+  "url": "https://github.com/gtxaspec/raptor/pull/215",
+  "repo": "gtxaspec/raptor",
+  "number": 215,
+  "group": "Other fixes",
+  "depends": [],
+  "waits": "",
+  "landed": "",
+  "quiet": "",
+  "pending": []
+ },
+ {
   "id": "cleanroom-headers",
   "url": "https://github.com/thingino/firmware/pull/2520",
   "repo": "thingino/firmware",
